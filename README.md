@@ -14,6 +14,7 @@
 | 巨碑 | `engine6.js` | `audio6.py` | `full6.sh` |
 | 影子没有国籍 | `engine7.js`、`sim7.js` | `audio7.py` | `full7.sh` |
 | 水位 | `engine8.js`、`data8/` | `audio8.py` | `full8.sh` |
+| 烟雨江南 | `engine9.js`、`ink9.js`、`assets9.js` | `audio9.py` | `full9.sh` |
 
 源文件都在 `film/`，发布文案在 `docs/`。成片和逐帧图片是渲染产物，不在仓库里。
 
@@ -22,7 +23,7 @@
 需要 Node.js、Playwright（带 Chromium）、Python 3（numpy）、ffmpeg。
 
 ```bash
-cd film && npm ci && mkdir -p out out2 out3 out4 out5 out6 out7 ../dist
+cd film && npm ci && mkdir -p out out2 out3 out4 out5 out6 out7 out9 ../dist
 ```
 
 以《影子没有国籍》为例，先模拟人群，再渲染全片，成片输出到 `dist/`：
