@@ -13,6 +13,7 @@
 | AI有多快 | `engine5.js` | `audio5.py` | `full5b.sh` |
 | 巨碑 | `engine6.js` | `audio6.py` | `full6.sh` |
 | 影子没有国籍 | `engine7.js`、`sim7.js` | `audio7.py` | `full7.sh` |
+| 水位 | `engine8.js`、`data8/` | `audio8.py` | `full8.sh` |
 
 源文件都在 `film/`，发布文案在 `docs/`。成片和逐帧图片是渲染产物，不在仓库里。
 
@@ -49,6 +50,21 @@ ffmpeg -y -i score6.wav -af "aresample=192000,alimiter=limit=0.84:level=false:at
 ```
 
 《AI有多快》在 `aresample=192000` 前面还要加 `volume=2.5dB,`。
+
+## 《水位》的数据和模型
+
+894 个职业的排名在 `docs/水位_894个职业排名.csv`。重新计算需要 pandas、scikit-learn、scipy：
+
+1. 新建一个数据文件夹，放入 [occ_level.csv](https://github.com/openai/GPTs-are-GPTs/blob/main/data/occ_level.csv)，再把 [O*NET 30.0 文本版](https://www.onetcenter.org/database.html) 解压到其中的 `onet/`。
+2. 在 `film/` 里依次运行（`数据文件夹` 换成实际路径）：
+
+```bash
+python3 data8/score8.py 数据文件夹 && python3 data8/map8.py 数据文件夹 . && mkdir -p out8 && bash full8.sh
+```
+
+- 地形高度 = 1 − AI 接触度（Eloundou 等人 2023 年的 GPT-4 评分，γ 口径）。接触度指 AI 能把任务时间省掉至少一半，不是失业预测。
+- 稳健度：七项指标的权重随机抽 2000 次，看职业有多少次排进前四分之一。选哪七项是主观设定。
+- 职业数据来自 O*NET 30.0（美国劳工部，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0)），已改动。接触度来自 *GPTs are GPTs*（Eloundou et al., 2023）。
 
 ## 照片署名
 

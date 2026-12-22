@@ -7,6 +7,9 @@ film/*.wav
 film/*.mp4
 film/sim7.bin
 film/sim7.json
+film/map8.*
+film/feat8.bin
+film/jobs8.json
 film/flags/src/
 film/flags/out/
 film/flags/*.png

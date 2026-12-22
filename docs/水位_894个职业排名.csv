@@ -1,0 +1,895 @@
+﻿职业 Occupation,稳健度% (2000次模拟中排进前25%的比例),掉进后25%的比例%,AI接触度%:仅聊天机器人,AI接触度%:加上软件,照顾人(百分位),担责任(百分位),临场判断(百分位),带人与谈判(百分位),动手(百分位),重复度(百分位),所需准备程度1-5
+Oral and Maxillofacial Surgeons,100.0,0.0,0,8,93,100,100,63,74,37,5
+Manufactured Building and Mobile Home Installers,100.0,0.0,8,8,73,82,81,90,100,44,2
+Physical Therapists,99.8,0.0,9,30,100,94,94,77,76,31,5
+Fish and Game Wardens,99.8,0.0,9,48,81,86,86,80,69,27,4
+Police and Sheriff's Patrol Officers,99.7,0.0,7,43,89,85,90,96,68,42,3
+"Morticians, Undertakers, and Funeral Arrangers",99.6,0.0,9,23,93,85,56,79,75,11,3
+Critical Care Nurses,99.5,0.0,10,59,99,88,88,92,73,43,4
+Orthotists and Prosthetists,99.4,0.0,17,38,95,71,91,69,64,26,5
+Physical Medicine and Rehabilitation Physicians,99.1,0.0,7,47,98,96,97,81,49,21,5
+Firefighters,98.9,0.0,11,18,91,94,61,67,97,42,3
+Physician Assistants,98.6,0.0,0,75,100,91,98,87,48,18,5
+First-Line Supervisors of Police and Detectives,98.4,0.0,11,55,92,97,94,99,63,36,2
+First-Line Supervisors of Firefighting and Prevention Workers,98.4,0.0,23,60,92,100,89,96,89,28,3
+Animal Control Workers,98.4,0.0,27,43,72,71,59,74,83,24,2
+Nurse Midwives,98.3,0.0,20,59,100,90,97,76,62,16,5
+Obstetricians and Gynecologists,98.0,0.0,0,79,95,94,99,80,58,26,5
+Midwives,98.0,0.0,16,60,99,79,89,77,58,2,5
+First-Line Supervisors of Correctional Officers,98.0,0.0,22,35,84,94,67,99,55,30,3
+Emergency Medicine Physicians,97.6,0.0,6,82,100,98,99,93,59,32,5
+Sports Medicine Physicians,97.2,0.0,8,70,98,91,99,86,59,8,5
+Prosthodontists,97.0,0.0,0,9,90,98,95,79,80,67,5
+First-Line Supervisors of Construction Trades and Extraction Workers,96.9,0.0,7,73,69,95,84,66,70,38,3
+Coroners,96.6,0.0,14,54,86,82,80,71,76,19,3
+Transit and Railroad Police,96.6,0.0,8,42,83,85,87,90,72,47,3
+Bicycle Repairers,96.3,0.0,0,21,81,66,65,52,85,18,2
+Acute Care Nurses,95.9,0.0,4,57,99,87,90,88,52,45,4
+Dermatologists,95.9,0.0,0,76,97,98,95,75,44,8,5
+Occupational Therapists,95.6,0.0,12,48,98,54,90,83,65,2,5
+"Ophthalmologists, Except Pediatric",95.6,0.0,6,79,99,95,100,82,54,37,5
+Solar Energy Installation Managers,95.5,0.0,0,87,71,93,84,86,79,49,3
+Nurse Anesthetists,95.1,0.0,0,33,97,94,96,87,77,75,5
+Clinical Nurse Specialists,94.2,0.0,7,83,96,90,94,94,41,18,5
+Fire Inspectors and Investigators,93.7,0.0,13,44,80,75,73,76,57,26,3
+Nannies,93.6,0.0,11,16,97,38,69,91,70,11,2
+"Entertainment and Recreation Managers, Except Gambling",93.5,0.0,18,53,78,79,72,95,51,14,4
+Nurse Practitioners,93.4,0.0,4,93,96,89,98,87,47,38,5
+Athletic Trainers,93.1,0.0,9,47,92,90,92,62,65,46,5
+Veterinarians,92.8,0.0,8,46,85,96,98,48,56,38,5
+Registered Nurses,92.8,0.0,5,62,98,93,78,78,88,62,4
+Podiatrists,92.6,0.0,0,57,94,96,98,41,59,28,5
+Wind Energy Operations Managers,92.5,0.0,6,81,75,99,84,98,65,47,3
+"Career/Technical Education Teachers, Secondary School",92.4,0.0,15,52,92,56,84,95,53,22,4
+Detectives and Criminal Investigators,92.3,0.0,10,53,86,92,96,84,53,54,3
+Correctional Officers and Jailers,92.2,0.0,23,30,85,91,69,97,60,61,2
+"Nursing Instructors and Teachers, Postsecondary",92.0,0.0,16,65,86,88,81,92,47,35,5
+"Captains, Mates, and Pilots of Water Vessels",91.8,0.0,20,33,68,98,87,69,83,63,3
+Facilities Managers,91.6,0.0,0,64,74,80,82,91,53,48,3
+Physical Therapist Assistants,91.0,0.0,10,21,95,62,56,50,81,24,3
+Urologists,90.8,0.0,7,64,93,98,99,77,60,66,5
+"Dentists, General",90.6,0.0,5,45,98,100,99,85,74,86,5
+Hospitalists,90.5,0.0,21,93,100,95,99,89,34,15,5
+Commercial Divers,89.7,0.0,0,13,65,92,57,59,99,48,3
+Anesthesiologists,89.6,0.0,0,50,92,97,99,65,56,61,5
+"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",89.2,0.0,15,56,70,92,63,85,80,57,3
+Coaches and Scouts,88.8,0.0,7,53,89,28,84,96,57,12,4
+Adapted Physical Education Specialists,88.6,0.0,30,65,97,34,74,78,80,5,5
+Neurologists,88.6,0.0,4,87,96,97,99,83,24,18,5
+Occupational Therapy Aides,88.6,0.0,22,26,94,75,30,73,71,22,3
+Occupational Therapy Assistants,88.5,0.0,19,35,98,82,74,72,76,69,3
+Funeral Home Managers,87.9,0.0,14,71,96,87,89,93,60,50,3
+Occupational Health and Safety Specialists,87.8,0.0,5,62,80,79,71,86,41,25,4
+Orthodontists,87.7,0.0,0,60,91,91,97,79,55,72,5
+Naturopathic Physicians,87.4,0.0,21,72,96,65,97,75,32,7,5
+First-Line Supervisors of Personal Service Workers,86.3,0.0,10,72,86,98,80,87,39,42,3
+Food Service Managers,86.1,0.0,6,77,85,89,57,92,62,43,2
+Spa Managers,86.0,0.0,24,81,95,73,91,99,38,33,3
+Loss Prevention Managers,85.4,0.0,6,81,78,78,91,98,36,34,4
+"Special Education Teachers, Secondary School",85.0,0.0,10,50,94,47,91,83,32,4,4
+Respiratory Therapists,85.0,0.0,10,31,93,80,70,64,75,68,3
+Preventive Medicine Physicians,85.0,0.0,0,93,86,91,98,92,16,13,5
+First-Line Supervisors of Security Workers,84.9,0.0,24,57,80,95,96,95,46,65,2
+Chiropractors,84.7,0.0,18,73,94,87,95,64,74,64,5
+Solar Thermal Installers and Technicians,84.6,0.0,0,10,43,84,67,58,69,25,3
+"First-Line Supervisors of Mechanics, Installers, and Repairers",84.4,0.0,3,79,65,75,76,74,64,44,3
+Clergy,83.9,0.0,19,48,84,64,90,96,16,7,5
+"Pediatricians, General",83.4,0.0,0,97,98,92,99,57,30,10,5
+Animal Trainers,82.9,0.0,7,14,64,56,54,61,73,14,2
+Optometrists,82.8,0.0,0,60,93,79,91,81,49,74,5
+Electrical Power-Line Installers and Repairers,82.6,0.0,0,0,49,99,70,32,100,39,2
+Industrial Production Managers,82.3,0.0,6,91,60,90,94,92,47,41,4
+"Education Administrators, Kindergarten through Secondary",82.3,0.0,2,82,92,65,90,100,21,0,5
+Stonemasons,82.0,0.0,0,0,45,96,75,50,99,58,2
+Aircraft Mechanics and Service Technicians,82.0,0.0,9,18,54,79,82,47,99,52,3
+Commercial Pilots,81.8,0.0,11,36,68,93,95,43,76,56,3
+"Meeting, Convention, and Event Planners",81.6,0.0,11,86,87,58,92,98,48,40,4
+"Education and Childcare Administrators, Preschool and Daycare",81.3,0.0,6,88,92,94,95,98,35,46,4
+Embalmers,81.2,0.0,4,4,82,91,60,23,81,37,3
+"Service Unit Operators, Oil and Gas",81.2,0.0,6,6,70,99,72,75,94,94,2
+Millwrights,80.9,0.0,0,4,74,97,42,75,100,80,2
+Audiologists,80.4,0.0,14,77,97,48,94,85,42,19,5
+Construction Managers,79.8,0.0,4,84,77,87,92,97,43,53,4
+Social and Community Service Managers,79.7,0.0,7,71,79,82,93,90,27,32,4
+Forest Fire Inspectors and Prevention Specialists,79.6,0.0,12,31,57,98,91,81,77,74,3
+General and Operations Managers,79.4,0.0,0,96,75,86,96,98,24,33,4
+Art Therapists,79.4,0.0,4,55,96,24,79,93,41,2,5
+"Elementary School Teachers, Except Special Education",79.3,0.0,5,57,97,59,56,92,32,10,4
+Allergists and Immunologists,79.0,0.0,17,73,96,93,98,66,26,36,5
+Hearing Aid Specialists,79.0,0.0,0,40,87,49,78,54,47,25,3
+Aircraft Cargo Handling Supervisors,78.9,0.0,10,50,69,97,83,66,81,87,2
+Surgical Assistants,78.8,0.0,0,8,89,80,29,63,97,59,3
+"Farmers, Ranchers, and Other Agricultural Managers",78.6,0.0,4,69,57,82,75,86,60,51,4
+"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",78.5,0.0,10,45,95,24,78,82,43,1,5
+Mental Health Counselors,78.4,0.0,8,43,87,39,94,96,13,1,5
+Chefs and Head Cooks,78.4,0.0,10,43,87,79,64,91,67,77,3
+Travel Guides,78.4,0.0,16,60,86,75,81,78,50,49,2
+Electricians,78.1,0.0,10,20,42,94,74,62,91,56,3
+Residential Advisors,78.0,0.0,10,38,89,76,31,93,41,10,3
+Chief Executives,77.6,0.0,10,82,72,92,100,100,19,43,5
+Licensed Practical and Licensed Vocational Nurses,77.2,0.0,8,42,99,88,62,74,61,73,3
+"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",77.0,0.0,7,14,56,87,68,54,92,59,3
+Flight Attendants,77.0,0.0,15,19,93,99,58,62,74,83,2
+Security Managers,76.6,0.0,7,89,83,84,88,99,43,45,4
+"Child, Family, and School Social Workers",76.4,0.0,6,43,88,48,94,99,22,36,4
+Exercise Physiologists,76.4,0.0,4,48,92,28,71,77,64,22,4
+Family Medicine Physicians,76.2,0.0,0,88,99,96,100,39,28,15,5
+"Career/Technical Education Teachers, Middle School",75.9,0.0,19,45,85,41,82,78,37,9,4
+Psychiatric Aides,75.8,0.0,12,12,97,68,25,85,55,37,2
+First-Line Supervisors of Material-Moving Machine and Vehicle Operators,75.8,0.0,15,59,74,97,84,91,50,71,3
+Security Management Specialists,75.6,0.0,17,87,74,64,85,94,33,13,4
+General Internal Medicine Physicians,75.2,0.0,0,91,98,88,98,64,40,51,5
+Veterinary Technologists and Technicians,74.8,0.0,7,26,83,77,41,51,82,44,3
+Foresters,74.5,0.0,0,74,47,63,93,79,54,19,4
+Psychiatrists,73.4,0.5,9,87,96,68,98,89,7,4,5
+First-Line Supervisors of Production and Operating Workers,72.8,0.0,15,65,69,89,80,86,57,72,3
+Hydroelectric Production Managers,72.6,0.0,6,63,67,99,95,95,37,69,3
+Emergency Management Directors,72.5,0.0,0,84,82,60,83,97,34,17,4
+Surgical Technologists,72.2,0.0,3,10,80,97,41,53,87,73,3
+"Rotary Drill Operators, Oil and Gas",72.1,0.0,5,5,54,100,63,60,99,88,2
+Forensic Science Technicians,72.0,0.0,6,71,75,77,73,37,64,26,3
+Lawyers,71.9,0.1,0,85,65,76,97,94,10,4,5
+Healthcare Social Workers,71.8,0.0,3,66,97,34,83,93,22,6,5
+Home Health Aides,71.2,0.0,8,8,91,68,20,70,61,36,2
+"Health Specialties Teachers, Postsecondary",70.9,0.0,12,82,68,58,93,74,39,7,5
+Marriage and Family Therapists,70.3,1.2,7,15,85,17,96,97,7,0,5
+"Kindergarten Teachers, Except Special Education",69.6,0.0,5,41,94,24,71,89,35,16,4
+Real Estate Sales Agents,69.6,0.0,0,88,84,49,78,95,30,21,3
+"Special Education Teachers, Preschool",68.8,0.0,11,29,94,31,67,71,44,14,5
+Advanced Practice Psychiatric Nurses,68.8,0.0,9,84,83,61,92,96,16,27,5
+Speech-Language Pathologists,68.5,0.0,17,73,97,39,95,72,28,12,5
+Medical Appliance Technicians,68.5,0.0,7,21,80,73,60,39,74,52,3
+Clinical Neuropsychologists,68.3,0.0,6,83,91,42,96,78,22,20,5
+Recreational Therapists,68.2,0.0,9,55,99,29,45,94,58,13,4
+Community Health Workers,67.9,0.0,8,56,95,40,55,84,55,28,4
+Lodging Managers,67.8,0.2,4,87,82,85,95,99,39,76,4
+Clinical and Counseling Psychologists,67.8,1.5,9,65,90,46,93,94,2,1,5
+Biofuels Production Managers,66.6,0.0,0,57,60,99,88,86,38,76,4
+Motorboat Operators,66.4,0.0,0,0,57,86,85,37,72,64,2
+Recreation Workers,66.1,0.0,12,36,91,45,35,90,50,21,4
+"First-Line Supervisors of Farming, Fishing, and Forestry Workers",65.1,0.0,14,42,38,86,76,73,67,57,3
+"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",64.1,0.0,9,9,87,89,39,43,78,66,2
+"Middle School Teachers, Except Special and Career/Technical Education",63.7,0.2,7,62,90,20,85,94,21,11,4
+"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",63.6,0.0,8,8,85,83,33,37,63,28,2
+Fitness and Wellness Coordinators,63.4,0.0,9,67,83,33,48,88,62,19,4
+Segmental Pavers,63.0,0.0,0,8,69,65,37,71,97,70,2
+Choreographers,62.8,0.0,6,49,89,43,27,89,62,28,3
+Substance Abuse and Behavioral Disorder Counselors,62.6,0.0,9,31,88,56,38,97,29,23,5
+Recycling Coordinators,62.6,0.0,14,62,63,87,78,85,43,47,2
+"Education Administrators, Postsecondary",61.9,1.2,2,85,64,63,96,97,5,12,5
+Security and Fire Alarm Systems Installers,61.4,0.3,7,27,31,89,77,10,90,14,3
+Human Resources Managers,61.4,0.4,4,92,77,66,93,100,14,38,4
+"Educational, Guidance, and Career Counselors and Advisors",60.8,0.7,5,53,88,40,70,93,11,16,5
+Tree Trimmers and Pruners,60.6,0.0,5,7,44,90,53,22,98,39,2
+"Explosives Workers, Ordnance Handling Experts, and Blasters",60.2,0.0,12,15,45,98,63,52,99,78,2
+Aviation Inspectors,60.1,0.0,8,60,64,97,84,72,55,80,3
+Helpers--Extraction Workers,60.0,0.0,0,0,56,87,37,49,100,65,2
+Mental Health and Substance Abuse Social Workers,60.0,0.5,0,54,88,27,76,98,16,19,5
+Architectural and Engineering Managers,59.8,0.0,0,94,59,66,94,89,26,29,5
+"Special Education Teachers, Middle School",59.8,0.0,8,53,95,44,50,84,24,8,4
+Athletes and Sports Competitors,59.8,0.0,0,0,55,59,42,74,82,59,2
+Sales Managers,59.3,1.2,0,90,79,45,87,100,8,12,4
+Producers and Directors,59.0,0.0,17,77,70,67,87,70,35,19,4
+Automotive and Watercraft Service Attendants,58.7,0.0,13,13,55,82,58,32,79,45,2
+"Secondary School Teachers, Except Special and Career/Technical Education",58.4,0.0,3,63,84,23,66,91,28,2,4
+"Plumbers, Pipefitters, and Steamfitters",58.4,0.0,4,17,40,83,68,21,89,40,3
+Operating Engineers and Other Construction Equipment Operators,57.6,0.0,4,7,43,99,39,43,89,49,2
+Bailiffs,57.2,0.0,4,4,81,25,30,82,54,10,3
+"Hairdressers, Hairstylists, and Cosmetologists",56.8,0.0,5,11,87,30,63,64,72,61,3
+Gambling Managers,56.8,1.5,32,82,78,93,93,97,30,68,2
+Airfield Operations Specialists,56.7,0.4,10,63,70,97,87,72,51,85,3
+Hoist and Winch Operators,56.4,1.1,0,0,55,91,87,34,82,96,2
+Carpenters,55.6,0.0,4,24,49,95,31,47,94,50,2
+Sailors and Marine Oilers,55.2,0.2,2,6,63,88,16,48,95,61,2
+Acupuncturists,54.8,0.0,17,17,96,36,80,28,51,16,5
+Skincare Specialists,53.3,0.0,6,33,88,34,53,68,63,43,3
+"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",53.0,0.0,12,82,62,76,77,81,30,24,4
+Quality Control Systems Managers,52.8,0.1,8,94,46,84,92,91,37,40,4
+Neuropsychologists,52.7,0.6,7,86,91,18,97,71,21,13,5
+Compliance Managers,52.6,0.7,8,96,70,83,72,95,22,34,4
+"Judges, Magistrate Judges, and Magistrates",52.0,1.7,0,83,65,74,100,66,3,28,5
+Occupational Health and Safety Technicians,51.9,0.0,12,67,73,83,57,90,37,46,3
+Zoologists and Wildlife Biologists,51.7,0.0,10,81,59,67,83,80,40,27,4
+Chief Sustainability Officers,51.7,0.8,17,94,66,41,88,94,12,4,5
+Motorcycle Mechanics,51.4,0.0,0,0,29,84,67,20,95,56,3
+Glaziers,51.2,0.0,0,17,57,83,27,35,92,47,2
+"Directors, Religious Activities and Education",51.0,2.6,15,73,90,6,76,90,27,1,4
+Weatherization Installers and Technicians,50.9,0.2,15,25,61,70,15,65,92,39,2
+Pharmacists,50.9,2.0,11,74,88,96,96,60,47,93,5
+Geothermal Production Managers,50.7,0.1,20,77,53,99,93,84,38,67,3
+Music Therapists,50.6,2.3,13,73,99,5,66,91,48,17,4
+Biomass Power Plant Managers,50.5,0.3,3,62,56,96,93,81,39,82,4
+Wind Turbine Service Technicians,50.2,1.3,0,9,53,95,63,28,98,94,3
+"Forestry and Conservation Science Teachers, Postsecondary",49.4,0.0,20,76,55,53,79,77,33,1,5
+Customs and Border Protection Officers,48.8,1.5,29,62,78,77,79,80,55,93,3
+Farm and Home Management Educators,47.8,0.9,7,67,67,14,86,85,39,4,5
+Probation Officers and Correctional Treatment Specialists,47.7,0.1,16,63,81,68,79,90,35,64,4
+"Radio, Cellular, and Tower Equipment Installers and Repairers",47.6,0.0,5,17,53,59,23,49,86,23,3
+Structural Iron and Steel Workers,47.4,0.8,0,6,52,83,24,11,100,38,2
+"Airline Pilots, Copilots, and Flight Engineers",47.3,1.5,9,61,65,96,90,56,62,94,4
+"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",46.8,0.0,7,38,50,84,87,80,51,80,2
+Industrial-Organizational Psychologists,46.4,5.8,9,89,61,55,91,95,2,9,5
+Automotive Service Technicians and Mechanics,46.3,0.0,4,13,36,58,76,35,89,49,3
+First-Line Supervisors of Retail Sales Workers,46.2,0.0,8,89,81,53,54,96,46,38,2
+Exercise Trainers and Group Fitness Instructors,46.0,0.0,0,3,85,28,39,52,79,35,3
+"Transportation, Storage, and Distribution Managers",45.6,0.0,4,93,61,80,81,96,31,54,4
+Nuclear Medicine Technologists,45.6,0.0,6,52,88,79,77,41,58,71,3
+"Recreation and Fitness Studies Teachers, Postsecondary",45.4,1.9,28,84,67,52,86,84,29,14,5
+Motorboat Mechanics and Service Technicians,45.2,2.8,8,8,16,72,70,2,93,22,3
+Anesthesiologist Assistants,45.0,0.0,0,33,84,81,50,37,59,58,5
+Psychiatric Technicians,45.0,0.5,0,24,98,27,19,90,47,25,3
+First-Line Supervisors of Office and Administrative Support Workers,44.0,0.2,8,90,77,62,66,98,34,39,3
+Construction and Building Inspectors,43.8,0.0,0,48,44,38,83,79,37,27,3
+Dietitians and Nutritionists,43.4,6.0,15,95,89,16,85,82,14,6,5
+Orderlies,42.8,4.0,0,0,90,80,25,36,83,98,2
+Butchers and Meat Cutters,42.4,1.4,5,21,69,89,18,65,75,86,2
+Management Analysts,42.4,2.0,10,71,62,52,84,95,8,24,4
+Locksmiths and Safe Repairers,42.3,0.0,8,8,58,46,32,44,88,28,2
+Massage Therapists,42.3,1.4,7,7,86,18,64,16,87,33,3
+Radiation Therapists,42.3,3.2,5,51,90,90,43,52,74,100,3
+Solar Photovoltaic Installers,42.2,0.0,0,22,39,91,49,30,93,59,2
+"Derrick Operators, Oil and Gas",42.2,0.4,0,0,44,84,45,38,95,86,1
+Mechanical Door Repairers,41.7,0.0,9,18,64,45,43,41,93,41,2
+"Excavating and Loading Machine and Dragline Operators, Surface Mining",41.6,0.0,0,0,33,68,38,58,98,74,2
+"Biological Science Teachers, Postsecondary",41.1,0.0,14,80,54,51,92,65,20,1,5
+"Electric Motor, Power Tool, and Related Repairers",40.9,0.0,10,12,32,65,66,41,89,57,3
+First-Line Supervisors of Non-Retail Sales Workers,40.6,1.8,11,96,71,73,86,99,23,66,4
+Endoscopy Technicians,40.6,2.6,8,17,82,72,29,48,87,97,2
+"Roustabouts, Oil and Gas",40.5,0.0,0,0,50,81,34,28,95,70,1
+"Teaching Assistants, Special Education",40.5,2.2,17,37,93,23,18,83,32,0,3
+"Telecommunications Equipment Installers and Repairers, Except Line Installers",39.8,0.0,23,33,58,37,86,33,83,40,3
+Veterinary Assistants and Laboratory Animal Caretakers,39.1,0.1,11,33,79,63,21,40,87,42,2
+Baggage Porters and Bellhops,39.0,0.0,7,22,79,50,33,44,84,38,2
+Parts Salespersons,38.6,0.0,17,51,81,66,47,77,57,52,2
+Rehabilitation Counselors,38.0,0.0,6,65,80,49,61,88,22,30,4
+"Pesticide Handlers, Sprayers, and Applicators, Vegetation",37.7,0.0,0,11,22,71,54,45,86,50,2
+Biofuels Processing Technicians,37.4,1.8,0,19,55,85,40,54,84,94,2
+Radiologists,37.2,2.8,0,98,91,86,97,50,45,81,5
+Ship Engineers,37.0,0.0,12,22,57,95,59,26,82,77,3
+Marketing Managers,37.0,6.2,6,94,60,57,88,93,5,21,4
+Physical Therapist Aides,36.9,0.3,12,24,87,58,15,38,71,27,2
+Instructional Coordinators,36.9,3.0,18,80,80,29,62,91,18,3,5
+Forest and Conservation Technicians,36.8,0.0,8,58,71,85,52,62,76,79,3
+Roofers,36.4,0.2,0,8,42,73,17,48,96,61,2
+"Preschool Teachers, Except Special Education",36.4,0.4,6,39,89,32,22,68,44,4,3
+Fundraising Managers,35.8,2.1,12,100,60,54,88,79,16,14,4
+First-Line Supervisors of Housekeeping and Janitorial Workers,35.6,0.0,16,37,71,77,26,86,64,70,2
+Sales Engineers,35.5,1.9,16,86,54,59,96,70,16,11,4
+"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",35.4,0.0,27,47,93,48,26,80,44,31,3
+Carpet Installers,35.4,0.8,0,12,18,67,47,16,95,28,2
+Elevator and Escalator Installers and Repairers,35.4,1.7,16,21,28,99,76,14,84,74,3
+Rail-Track Laying and Maintenance Equipment Operators,35.4,1.8,0,0,48,86,22,28,99,83,2
+Health Education Specialists,35.2,0.4,26,81,84,51,60,84,38,30,4
+Bus and Truck Mechanics and Diesel Engine Specialists,35.1,4.4,0,0,16,92,46,8,96,60,3
+"Opticians, Dispensing",34.8,0.0,10,48,87,36,56,88,54,69,3
+School Psychologists,34.5,13.4,0,78,82,6,87,80,1,3,5
+"Wholesale and Retail Buyers, Except Farm Products",34.1,0.0,3,90,63,65,81,83,35,49,3
+"Mobile Heavy Equipment Mechanics, Except Engines",33.6,0.0,5,15,28,72,62,32,98,62,3
+"Chemistry Teachers, Postsecondary",33.4,0.2,18,69,43,74,80,60,21,9,5
+Natural Sciences Managers,33.4,2.9,13,100,41,80,64,87,32,15,5
+Phlebotomists,33.1,5.1,15,22,89,92,21,56,62,96,3
+Helpers--Carpenters,32.4,1.4,0,0,47,74,25,13,94,54,2
+Farm Equipment Mechanics and Service Technicians,32.0,0.0,12,12,28,69,71,22,96,55,3
+Hazardous Materials Removal Workers,31.8,0.9,3,13,60,70,13,49,87,67,3
+"Architecture Teachers, Postsecondary",31.7,5.8,20,78,76,9,76,87,19,14,5
+Solar Energy Systems Engineers,31.1,0.0,8,84,35,85,73,58,45,18,4
+"Floor Layers, Except Carpet, Wood, and Hard Tiles",31.0,0.0,0,0,36,56,34,22,70,17,2
+Public Safety Telecommunicators,30.8,10.8,41,91,79,88,83,85,33,90,2
+Labor Relations Specialists,30.6,7.8,17,92,68,35,70,93,3,8,4
+Medical and Health Services Managers,30.4,3.2,0,86,80,52,77,100,20,75,4
+Brickmasons and Blockmasons,30.2,0.3,0,8,34,61,19,39,96,48,2
+Pile Driver Operators,30.1,9.6,0,0,20,94,24,4,97,58,2
+Supply Chain Managers,30.0,1.8,0,98,57,64,76,99,13,39,4
+"Maintenance and Repair Workers, General",29.9,0.0,4,24,37,84,45,36,93,77,3
+"Special Education Teachers, Elementary School",29.9,1.1,10,53,93,20,35,68,32,2,4
+Dental Hygienists,29.7,0.0,6,31,83,50,37,63,73,72,3
+Highway Maintenance Workers,29.6,2.8,0,3,55,83,25,48,76,92,2
+Postmasters and Mail Superintendents,29.1,3.2,14,90,78,81,57,98,29,73,2
+Riggers,28.8,6.0,0,0,41,93,34,11,90,83,2
+Telecommunications Line Installers and Repairers,28.6,0.0,3,3,55,46,55,25,92,69,2
+"Career/Technical Education Teachers, Postsecondary",28.6,0.2,13,85,77,24,55,80,52,19,3
+Industrial Truck and Tractor Operators,28.1,3.2,0,6,18,88,28,32,98,73,2
+Biomass Plant Technicians,28.1,4.4,6,21,31,95,70,48,66,95,2
+"Computer Science Teachers, Postsecondary",28.1,8.0,17,86,65,13,89,72,11,5,5
+Helpers--Electricians,28.0,1.0,2,2,47,33,18,46,98,49,2
+Financial Managers,28.0,2.2,0,96,58,77,79,89,14,55,4
+Pipelayers,27.4,2.1,0,7,35,85,20,16,72,34,1
+Boilermakers,27.4,5.5,0,6,21,76,41,3,85,39,2
+Childcare Workers,26.8,0.0,11,18,86,49,23,55,45,18,2
+Nursing Assistants,26.3,2.8,5,15,94,80,9,30,61,61,3
+Administrative Services Managers,26.2,0.0,9,70,66,72,53,89,41,46,3
+Tire Repairers and Changers,26.2,3.8,0,0,50,78,20,25,91,82,2
+"Arbitrators, Mediators, and Conciliators",26.2,9.2,10,90,48,25,86,83,3,6,5
+First-Line Supervisors of Gambling Services Workers,26.1,2.9,31,56,85,85,45,81,44,88,2
+Range Managers,25.8,0.0,0,74,46,51,61,85,57,33,4
+"Communications Teachers, Postsecondary",25.5,10.4,12,73,63,15,88,82,11,11,5
+Talent Directors,25.3,4.2,8,92,29,67,72,81,9,10,4
+"Tank Car, Truck, and Ship Loaders",25.0,5.4,7,7,27,93,36,30,98,89,2
+Medical Equipment Preparers,25.0,9.4,7,15,59,90,31,18,88,96,2
+"Rail Yard Engineers, Dinkey Operators, and Hostlers",24.9,3.5,20,20,8,96,38,38,88,62,2
+Interior Designers,24.8,0.1,0,100,77,27,55,88,26,20,4
+Cement Masons and Concrete Finishers,24.7,10.2,0,0,37,81,19,28,99,92,1
+"Anthropology and Archeology Teachers, Postsecondary",24.6,4.4,29,76,76,12,66,78,24,8,5
+"Roof Bolters, Mining",24.3,11.8,0,0,53,84,14,14,93,88,2
+"Makeup Artists, Theatrical and Performance",24.0,0.0,5,63,78,41,33,55,64,22,3
+Construction Laborers,23.9,6.8,0,10,23,63,9,22,94,32,2
+Bartenders,23.6,4.7,11,28,84,4,24,76,66,44,2
+Personal Care Aides,23.5,0.8,17,28,99,66,16,53,66,62,2
+Real Estate Brokers,23.4,2.1,0,100,64,52,84,83,12,35,4
+Forest and Conservation Workers,23.4,9.2,4,4,4,72,39,10,80,23,2
+Merchandise Displayers and Window Trimmers,23.2,3.7,0,61,56,5,38,55,91,18,3
+Furniture Finishers,22.8,0.5,0,6,40,42,19,33,85,28,2
+Magnetic Resonance Imaging Technologists,22.7,2.8,4,60,80,80,41,61,67,94,3
+Media Technical Directors/Managers,22.5,0.0,0,85,56,71,90,63,42,61,4
+Stationary Engineers and Boiler Operators,22.2,1.7,14,19,34,90,50,50,75,87,3
+Training and Development Managers,22.2,7.8,9,91,74,21,62,94,14,17,4
+"Property, Real Estate, and Community Association Managers",22.1,2.1,0,89,51,62,51,95,14,20,4
+Continuous Mining Machine Operators,22.0,4.1,0,0,34,81,51,7,79,71,2
+"Buyers and Purchasing Agents, Farm Products",21.8,0.4,6,100,44,69,89,82,25,60,4
+Home Appliance Repairers,21.6,0.2,7,22,38,32,66,27,88,40,2
+Retail Loss Prevention Specialists,21.3,0.0,10,66,75,71,67,67,43,56,2
+Floor Sanders and Finishers,21.2,6.8,0,14,14,77,35,31,96,79,1
+Fundraisers,21.2,9.6,15,88,74,33,55,97,10,19,4
+Air Traffic Controllers,21.1,8.8,9,59,70,78,97,55,25,97,3
+Fishing and Hunting Workers,21.0,0.2,0,9,32,42,33,21,86,32,1
+Medical and Clinical Laboratory Technologists,21.0,4.3,7,39,66,78,73,49,59,98,4
+Fence Erectors,20.9,10.8,5,5,43,85,12,28,91,87,2
+Cardiovascular Technologists and Technicians,20.8,2.2,9,63,91,75,51,36,68,90,3
+Animal Scientists,20.6,6.2,12,94,51,57,91,76,31,30,5
+Social and Human Service Assistants,20.4,0.0,21,57,88,48,45,88,31,53,4
+"Insulation Workers, Mechanical",20.2,1.2,0,9,27,39,26,25,92,32,2
+"Helpers--Installation, Maintenance, and Repair Workers",20.2,10.2,0,7,23,79,18,10,91,54,2
+"Fraud Examiners, Investigators and Analysts",20.1,3.4,9,86,59,64,91,86,23,64,4
+Wellhead Pumpers,20.1,6.0,0,0,4,62,64,24,76,57,2
+Pest Control Workers,20.0,0.0,17,33,57,41,75,67,69,67,2
+"Agricultural Sciences Teachers, Postsecondary",19.8,3.4,22,78,50,29,80,62,41,3,5
+"Physics Teachers, Postsecondary",19.6,4.5,12,72,55,12,82,62,24,5,5
+Avionics Technicians,19.5,0.0,12,36,46,67,47,39,68,29,3
+Environmental Restoration Planners,19.4,8.0,9,96,50,22,71,81,36,3,5
+"Meat, Poultry, and Fish Cutters and Trimmers",19.4,8.6,0,0,63,55,24,46,82,99,1
+"Social Work Teachers, Postsecondary",19.4,13.6,16,68,66,9,75,79,8,5,5
+Energy Auditors,19.2,0.8,0,85,20,48,77,63,54,15,3
+Signal and Track Switch Repairers,19.2,10.2,8,8,4,78,58,8,78,48,3
+Fallers,19.2,14.4,0,6,0,63,52,4,97,40,1
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",19.1,13.4,17,35,77,0,28,89,25,4,1
+"Cooks, Institution and Cafeteria",19.0,0.0,3,21,72,66,27,44,63,51,2
+"Painters, Construction and Maintenance",18.9,2.6,6,6,53,54,14,22,86,46,2
+"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",18.8,0.8,18,78,64,28,78,68,21,13,5
+"Art, Drama, and Music Teachers, Postsecondary",18.7,7.0,12,75,76,7,56,70,46,6,5
+Shuttle Drivers and Chauffeurs,18.5,0.1,19,31,83,67,21,47,61,47,2
+Septic Tank Servicers and Sewer Pipe Cleaners,18.2,0.6,6,9,38,62,32,17,91,49,1
+Gas Compressor and Gas Pumping Station Operators,18.2,5.1,23,31,26,90,43,26,94,83,2
+Terrazzo Workers and Finishers,18.2,14.3,0,0,23,61,5,17,98,50,2
+Radiologic Technologists and Technicians,18.0,2.6,0,75,94,78,39,42,69,88,3
+"Control and Valve Installers and Repairers, Except Mechanical Door",17.8,1.7,10,17,48,81,40,16,83,73,3
+Computer and Information Systems Managers,17.8,11.0,12,94,40,82,89,87,26,76,4
+Advertising Sales Agents,17.7,15.8,18,90,72,14,72,84,18,11,4
+"Agents and Business Managers of Artists, Performers, and Athletes",17.6,4.9,17,91,48,33,73,78,13,7,4
+Recreational Vehicle Service Technicians,17.6,8.8,6,6,43,13,38,14,84,17,2
+"Electronic Equipment Installers and Repairers, Motor Vehicles",17.5,0.0,17,17,51,42,39,53,90,63,3
+Information Technology Project Managers,17.5,7.4,14,100,72,61,63,96,12,47,4
+Tutors,17.5,16.7,17,91,88,1,50,76,11,3,3
+"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",17.5,16.8,22,78,53,14,81,74,3,1,5
+Training and Development Specialists,17.3,17.3,11,100,79,16,58,90,12,12,4
+Fire-Prevention and Protection Engineers,17.2,11.7,8,100,31,48,73,84,19,6,4
+Dietetic Technicians,16.9,0.8,17,91,81,76,46,72,56,66,3
+Helpers--Roofers,16.8,7.4,0,0,45,70,2,46,77,74,2
+Media Programming Directors,16.8,14.0,13,85,61,60,86,97,19,78,4
+Locomotive Engineers,16.7,12.6,21,36,12,91,75,14,81,75,2
+Public Relations Specialists,16.7,17.2,24,94,66,45,57,94,6,15,4
+Treasurers and Controllers,16.5,11.9,0,95,27,69,93,88,4,53,4
+"Physicians, Pathologists",16.4,5.2,6,88,52,75,97,59,40,89,5
+Curators,16.2,1.5,15,85,37,40,74,62,48,7,5
+"Earth Drillers, Except Oil and Gas",16.0,2.1,9,18,17,72,41,27,94,62,2
+"Paper Goods Machine Setters, Operators, and Tenders",16.0,6.4,0,0,47,75,22,35,78,88,2
+Passenger Attendants,15.8,10.8,17,28,94,11,7,60,42,25,2
+Reinforcing Iron and Rebar Workers,15.7,24.0,0,14,17,77,7,15,99,70,2
+"Insulation Workers, Floor, Ceiling, and Wall",15.6,5.5,0,10,22,47,13,41,95,45,2
+Agricultural Equipment Operators,15.6,18.5,0,0,22,22,1,37,92,34,1
+"Refractory Materials Repairers, Except Brickmasons",15.5,16.5,0,0,41,60,8,9,94,65,2
+"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",15.2,17.8,0,0,40,34,10,7,95,43,2
+"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",15.0,6.2,24,100,71,32,78,81,49,40,4
+Railroad Conductors and Yardmasters,14.8,0.0,8,47,47,88,61,34,69,77,2
+Hydroelectric Plant Technicians,14.8,1.0,10,10,38,74,27,17,80,46,3
+Neurodiagnostic Technologists,14.6,0.0,6,62,86,57,56,41,63,64,3
+Medical Assistants,14.6,0.2,18,54,94,58,20,54,49,51,3
+Government Property Inspectors and Investigators,14.5,0.0,12,76,52,49,82,67,46,37,3
+Genetic Counselors,14.3,19.8,11,89,76,27,72,62,2,2,5
+Diagnostic Medical Sonographers,14.2,1.8,11,50,89,51,56,55,67,88,3
+"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",14.2,10.6,18,63,82,22,52,69,7,10,4
+Paperhangers,14.2,26.6,0,5,2,45,24,8,96,43,2
+Adhesive Bonding Machine Operators and Tenders,14.0,31.2,6,6,29,82,20,3,96,97,2
+Automotive Body and Related Repairers,13.9,0.0,0,9,24,59,30,35,78,51,2
+Chemical Equipment Operators and Tenders,13.8,9.8,9,22,28,87,44,29,81,94,2
+Crane and Tower Operators,13.7,20.4,11,26,2,89,34,16,89,71,3
+Sheet Metal Workers,13.6,15.8,0,13,27,71,9,58,86,93,2
+"Political Science Teachers, Postsecondary",13.6,25.3,17,78,36,3,89,72,1,2,5
+Landscape Architects,13.4,0.0,0,84,64,29,51,75,28,12,4
+"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",13.4,14.4,8,25,11,93,41,19,80,77,2
+Floral Designers,13.2,0.0,7,33,72,41,28,35,62,20,2
+"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",13.2,32.8,0,0,27,73,4,3,95,79,2
+Farm Labor Contractors,13.0,0.0,0,29,51,83,46,36,44,64,2
+Ophthalmic Medical Technologists,13.0,0.0,3,70,90,51,35,57,43,51,3
+Musical Instrument Repairers and Tuners,13.0,21.3,0,4,17,7,61,9,80,37,3
+Orthoptists,12.8,0.2,19,88,90,32,65,43,41,26,5
+Transportation Engineers,12.8,5.0,2,98,28,68,65,90,21,29,4
+"Stone Cutters and Carvers, Manufacturing",12.8,19.2,0,17,33,57,8,46,97,90,2
+Rail Car Repairers,12.6,8.0,6,13,39,44,12,18,91,35,2
+Plasterers and Stucco Masons,12.5,4.2,8,8,49,43,14,31,91,64,1
+Outdoor Power Equipment and Other Small Engine Mechanics,12.0,3.8,14,21,23,38,31,21,88,24,2
+"Psychology Teachers, Postsecondary",12.0,14.8,16,80,66,9,83,68,5,16,5
+"Farmworkers, Farm, Ranch, and Aquacultural Animals",11.9,3.6,0,12,30,37,29,18,83,30,2
+Nuclear Power Reactor Operators,11.8,2.8,18,45,44,98,59,46,38,80,3
+Wind Energy Development Managers,11.7,13.4,7,100,32,30,71,80,23,5,4
+Advertising and Promotions Managers,11.6,5.9,0,95,59,42,78,63,17,14,4
+Park Naturalists,11.4,9.3,18,85,76,22,26,71,45,10,4
+First-Line Supervisors of Food Preparation and Serving Workers,11.2,11.0,22,80,82,51,15,91,57,85,2
+Epidemiologists,11.2,17.1,0,88,59,24,90,68,4,20,5
+"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",11.1,25.6,0,8,33,86,11,23,81,95,2
+"English Language and Literature Teachers, Postsecondary",11.0,28.2,25,80,66,2,57,86,6,4,5
+"Cutting and Slicing Machine Setters, Operators, and Tenders",11.0,29.0,5,9,23,76,12,31,94,99,2
+Automotive Glass Installers and Repairers,11.0,34.6,0,0,12,23,8,14,89,31,2
+Cooling and Freezing Equipment Operators and Tenders,10.9,9.0,8,8,16,74,47,34,77,85,2
+Logging Equipment Operators,10.8,19.0,19,19,14,94,37,31,79,94,1
+Urban and Regional Planners,10.8,28.8,0,95,51,8,51,88,8,0,5
+"Grinding and Polishing Workers, Hand",10.6,28.4,4,4,37,21,5,50,98,86,2
+Foundry Mold and Coremakers,10.6,43.6,0,0,5,67,10,6,97,80,2
+Biofuels/Biodiesel Technology and Product Development Managers,10.4,0.0,10,72,25,62,83,56,40,33,4
+"Purchasing Agents, Except Wholesale, Retail, and Farm Products",10.3,14.4,5,89,39,40,85,98,9,65,4
+Dining Room and Cafeteria Attendants and Bartender Helpers,10.3,14.6,0,0,71,20,4,28,56,37,1
+Investment Fund Managers,10.3,25.6,0,100,12,67,95,63,1,25,5
+Nuclear Monitoring Technicians,10.2,0.0,15,30,63,79,41,52,49,40,3
+Security Guards,10.0,0.0,17,17,64,69,35,75,53,68,2
+Animal Caretakers,10.0,4.2,18,36,60,48,23,13,69,18,2
+"Law Teachers, Postsecondary",10.0,29.4,12,78,35,17,87,65,1,2,5
+"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",9.8,28.5,0,4,7,64,43,17,92,92,2
+"Potters, Manufacturing",9.8,31.8,0,17,1,45,34,1,97,54,3
+Engine and Other Machine Assemblers,9.6,18.2,0,19,36,50,13,10,93,60,2
+Brownfield Redevelopment Specialists and Site Managers,9.4,5.4,5,88,26,37,64,77,22,10,4
+Upholsterers,9.2,12.8,12,26,40,20,10,35,94,36,2
+"Mixing and Blending Machine Setters, Operators, and Tenders",9.2,41.4,11,11,6,92,26,11,90,98,2
+Human Factors Engineers and Ergonomists,9.0,3.0,14,88,60,32,77,62,27,15,5
+Gas Plant Operators,9.0,12.6,6,12,25,93,51,27,56,90,2
+Geothermal Technicians,8.9,5.6,6,35,32,75,60,37,85,89,2
+Robotics Engineers,8.6,4.0,41,77,26,74,80,67,47,43,4
+Concierges,8.6,24.6,13,80,90,16,28,69,25,13,2
+Chemical Plant and System Operators,8.6,28.0,3,27,11,86,76,10,69,97,2
+Self-Enrichment Teachers,8.3,7.7,16,56,73,11,39,53,35,9,3
+"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",8.0,1.2,24,44,52,95,33,33,65,79,3
+Environmental Engineers,8.0,9.8,13,98,40,73,54,78,17,22,4
+Speech-Language Pathology Assistants,8.0,12.2,32,89,87,21,31,39,30,11,3
+Purchasing Managers,8.0,17.0,23,94,61,45,67,99,10,59,4
+Packaging and Filling Machine Operators and Tenders,8.0,22.8,0,0,41,80,16,28,73,99,2
+Museum Technicians and Conservators,7.8,4.8,5,42,17,37,49,25,74,17,4
+"Philosophy and Religion Teachers, Postsecondary",7.8,26.5,25,77,62,11,79,66,5,9,5
+Metal-Refining Furnace Operators and Tenders,7.7,42.2,8,12,8,81,13,23,92,99,2
+Water Resource Specialists,7.6,10.4,5,95,23,38,72,75,18,12,4
+"Environmental Science Teachers, Postsecondary",7.4,4.9,26,78,52,34,65,61,21,9,5
+Funeral Attendants,7.4,33.7,18,18,77,5,6,5,59,11,2
+Timing Device Assemblers and Adjusters,7.4,44.6,0,12,5,2,29,4,64,6,2
+Photographers,7.3,0.0,4,73,68,21,37,73,61,35,3
+Dredge Operators,7.2,39.6,0,0,1,48,26,12,88,72,2
+Tire Builders,7.2,52.0,0,4,16,54,4,8,99,94,2
+Transportation Security Screeners,7.1,11.5,0,52,76,50,18,63,79,96,2
+Petroleum Engineers,7.0,10.4,17,89,35,67,77,63,9,22,4
+Transportation Planners,7.0,32.8,9,95,31,23,56,83,12,3,4
+Dental Assistants,6.9,3.6,13,40,84,57,16,55,60,78,3
+Animal Breeders,6.8,29.5,9,24,2,29,39,5,77,15,2
+Landscaping and Groundskeeping Workers,6.8,31.0,0,5,48,31,1,12,87,62,1
+"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",6.7,33.0,0,0,19,44,8,11,82,53,1
+"Paving, Surfacing, and Tamping Equipment Operators",6.7,34.0,0,0,36,70,6,11,77,85,2
+"Architects, Except Landscape and Naval",6.6,0.0,7,91,59,47,54,88,31,35,5
+Food Scientists and Technologists,6.4,0.0,0,69,56,47,64,84,43,45,4
+Crossing Guards and Flaggers,6.4,2.7,5,16,67,38,30,18,50,18,2
+Geneticists,6.4,3.3,21,81,57,23,85,70,30,30,5
+Cleaners of Vehicles and Equipment,6.4,19.1,6,11,24,52,9,23,84,57,2
+"Cooks, Fast Food",6.1,23.6,0,0,33,60,3,12,49,30,1
+"Umpires, Referees, and Other Sports Officials",6.0,6.5,25,38,45,8,46,61,36,13,2
+Reservation and Transportation Ticket Agents and Travel Clerks,6.0,16.6,11,80,91,36,51,69,63,98,2
+Recycling and Reclamation Workers,6.0,41.8,4,4,14,49,3,15,91,66,2
+"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",5.8,30.7,7,7,7,78,31,20,82,85,2
+"Dispatchers, Except Police, Fire, and Ambulance",5.7,27.6,35,100,70,84,79,60,21,93,2
+"Administrative Law Judges, Adjudicators, and Hearing Officers",5.6,21.2,15,85,49,25,98,69,9,60,5
+"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",5.6,26.2,0,0,22,23,12,27,70,36,3
+"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",5.6,31.6,12,24,34,76,26,11,90,97,2
+Conservation Scientists,5.4,3.8,0,86,62,20,43,76,55,24,4
+Retail Salespersons,5.4,4.6,8,61,81,27,18,77,45,41,2
+"Electrical and Electronics Installers and Repairers, Transportation Equipment",5.3,8.8,16,32,20,70,20,33,89,64,3
+Fashion Designers,5.2,0.8,0,78,67,27,38,93,38,51,3
+Water/Wastewater Engineers,5.1,22.0,7,93,25,35,62,83,13,14,4
+Manicurists and Pedicurists,5.1,23.7,6,11,73,11,3,33,42,29,2
+"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",5.1,45.5,16,16,18,89,6,13,82,90,2
+Actors,5.0,28.2,16,22,61,12,11,16,52,9,2
+Biochemists and Biophysicists,4.9,5.2,14,77,34,63,89,59,38,71,5
+Barbers,4.9,10.4,9,24,81,38,25,10,70,60,3
+"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4.9,14.2,8,13,38,33,18,41,93,76,2
+Set and Exhibit Designers,4.8,10.0,0,78,30,16,47,58,39,7,5
+"Geography Teachers, Postsecondary",4.8,31.4,18,77,45,4,71,65,6,6,5
+Economists,4.8,44.8,0,100,15,17,88,48,0,4,5
+"Tool Grinders, Filers, and Sharpeners",4.7,50.8,0,7,2,46,18,15,86,77,2
+"Substitute Teachers, Short-Term",4.6,16.4,28,44,68,12,20,53,27,16,4
+Tile and Stone Setters,4.6,31.3,2,15,18,39,10,15,84,44,2
+Power Distributors and Dispatchers,4.6,37.0,8,67,24,100,75,26,18,91,3
+Structural Metal Fabricators and Fitters,4.6,44.8,0,5,18,35,4,19,85,63,2
+"Criminal Justice and Law Enforcement Teachers, Postsecondary",4.5,16.8,22,78,62,27,80,57,4,20,5
+Chemical Engineers,4.4,13.1,8,85,12,70,68,60,13,21,4
+"Cooks, Short Order",4.4,33.7,0,0,43,17,12,14,52,34,2
+"Pourers and Casters, Metal",4.2,60.4,0,0,2,16,5,17,88,65,2
+"Engineering Teachers, Postsecondary",4.0,28.1,14,86,17,29,65,67,12,7,5
+Cabinetmakers and Bench Carpenters,4.0,50.2,6,18,6,28,16,8,96,53,2
+"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",3.9,47.7,0,6,3,69,32,6,72,88,2
+Human Resources Specialists,3.8,17.0,33,96,69,71,62,82,18,67,4
+"History Teachers, Postsecondary",3.6,35.4,22,80,50,4,85,65,5,16,5
+"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",3.6,44.6,7,21,19,13,1,30,95,52,1
+"Molders, Shapers, and Casters, Except Metal and Plastic",3.6,63.3,0,0,18,43,1,7,90,97,2
+"Foreign Language and Literature Teachers, Postsecondary",3.5,45.4,27,80,55,1,67,45,3,1,5
+Non-Destructive Testing Specialists,3.4,2.3,0,59,49,81,49,59,62,87,2
+Power Plant Operators,3.4,12.5,9,38,47,88,44,16,60,85,2
+Loan Officers,3.4,26.5,20,98,46,66,92,51,15,59,4
+"Teaching Assistants, Postsecondary",3.4,44.6,33,73,74,4,21,42,16,5,5
+Compensation and Benefits Managers,3.3,20.2,13,89,54,36,79,87,4,53,4
+Private Detectives and Investigators,3.2,0.0,7,70,46,38,86,49,33,42,3
+Subway and Streetcar Operators,3.2,9.2,41,41,68,77,33,44,73,95,2
+Conveyor Operators and Tenders,3.2,22.8,7,14,21,69,18,24,85,75,1
+Equal Opportunity Representatives and Officers,3.2,27.0,40,80,58,24,88,76,4,41,4
+Patient Representatives,3.2,35.4,10,95,95,20,49,77,31,86,3
+"Model Makers, Wood",3.2,38.2,8,23,13,37,15,18,93,49,3
+Political Scientists,3.2,44.5,4,92,43,1,72,50,1,3,5
+Dishwashers,3.2,52.6,0,0,21,14,0,6,68,34,1
+"Locker Room, Coatroom, and Dressing Room Attendants",3.0,29.4,6,6,72,11,6,24,42,26,2
+Fiberglass Laminators and Fabricators,2.9,34.0,0,4,33,50,7,24,80,79,2
+"Claims Adjusters, Examiners, and Investigators",2.9,39.3,8,96,62,30,94,67,13,91,4
+Drywall and Ceiling Tile Installers,2.9,54.0,0,8,11,46,16,2,83,73,2
+"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",2.9,60.6,18,18,6,55,11,12,97,91,2
+Nuclear Technicians,2.8,0.0,7,21,43,82,45,38,61,68,3
+Gambling Surveillance Officers and Gambling Investigators,2.8,6.6,25,62,63,77,73,48,34,84,2
+"Education Teachers, Postsecondary",2.8,11.4,17,81,51,40,83,68,7,33,5
+Logisticians,2.8,15.0,9,91,61,41,65,92,10,58,4
+Freight Forwarders,2.8,20.1,17,100,71,50,30,92,40,69,2
+Personal Financial Advisors,2.8,22.4,5,95,69,34,71,73,0,24,4
+"Business Teachers, Postsecondary",2.8,29.7,18,80,42,6,78,57,11,13,5
+"Interviewers, Except Eligibility and Loan",2.8,34.1,52,83,84,57,27,87,29,95,3
+"Patternmakers, Wood",2.8,40.4,21,31,14,57,46,2,93,76,3
+"Mathematical Science Teachers, Postsecondary",2.8,41.4,30,78,58,0,60,47,6,6,5
+Physicists,2.8,47.4,55,95,40,8,69,52,10,1,5
+Tour Guides and Escorts,2.8,50.5,15,38,75,4,13,14,24,7,3
+"Laborers and Freight, Stock, and Material Movers, Hand",2.8,52.6,4,4,5,44,9,34,86,91,2
+Tapers,2.8,55.8,0,0,6,34,9,3,68,47,2
+"Food Servers, Nonrestaurant",2.7,7.6,7,19,73,60,11,40,66,79,2
+"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",2.7,45.3,11,11,13,78,19,8,81,84,2
+"Electronics Engineers, Except Computer",2.7,46.4,29,85,19,10,76,35,36,6,4
+"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",2.7,55.0,2,14,30,41,7,8,89,87,2
+"Mining and Geological Engineers, Including Mining Safety Engineers",2.6,21.1,11,85,9,53,85,69,20,35,4
+"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",2.6,38.6,2,7,34,31,22,12,72,66,2
+Watch and Clock Repairers,2.6,40.2,13,27,26,3,38,8,54,9,3
+"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",2.6,48.2,0,5,21,53,13,17,74,84,2
+"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",2.6,52.6,5,9,3,81,14,12,75,90,2
+Light Truck Drivers,2.5,35.2,23,50,37,51,10,24,96,72,2
+Sociologists,2.5,43.8,15,92,54,4,68,53,2,6,5
+Nuclear Engineers,2.4,24.2,25,85,15,65,52,76,14,20,4
+Sustainability Specialists,2.4,49.6,21,100,37,9,41,76,8,3,4
+"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",2.4,59.8,3,10,11,50,17,12,90,98,2
+Slaughterers and Meat Packers,2.4,61.9,0,0,10,55,0,1,73,78,2
+"Maintenance Workers, Machinery",2.3,29.2,11,17,15,72,40,13,81,83,3
+Aerospace Engineering and Operations Technologists and Technicians,2.2,7.2,10,55,15,74,68,20,48,36,3
+Dental Laboratory Technicians,2.2,16.3,0,8,32,43,30,45,58,84,2
+"Petroleum Pump System Operators, Refinery Operators, and Gaugers",2.2,35.4,5,34,16,87,36,19,73,92,2
+"Sawing Machine Setters, Operators, and Tenders, Wood",2.2,63.6,0,12,3,45,13,3,86,83,2
+Surveyors,2.1,2.4,11,87,45,83,47,59,58,68,4
+Nanosystems Engineers,2.1,2.9,27,91,50,60,73,65,37,31,5
+"Layout Workers, Metal and Plastic",2.1,21.5,0,26,25,47,11,28,87,59,2
+Tool and Die Makers,2.1,24.0,9,28,0,61,61,3,70,46,3
+"Rock Splitters, Quarry",2.1,58.1,0,15,4,25,2,1,87,40,1
+Materials Engineers,2.0,0.0,15,83,41,52,52,71,34,24,4
+Ophthalmic Medical Technicians,2.0,7.4,5,61,83,62,28,32,42,76,3
+"Energy Engineers, Except Wind and Solar",2.0,17.5,10,100,32,41,63,73,19,17,4
+Procurement Clerks,2.0,18.6,26,97,68,17,86,56,31,48,2
+Writers and Authors,2.0,39.2,73,100,57,35,45,52,7,8,4
+"Pump Operators, Except Wellhead Pumpers",1.9,9.4,17,33,28,76,35,38,79,86,2
+Print Binding and Finishing Workers,1.9,47.6,5,13,17,60,22,19,83,97,2
+Maids and Housekeeping Cleaners,1.9,52.3,0,0,58,6,1,13,60,60,1
+"Securities, Commodities, and Financial Services Sales Agents",1.8,19.4,21,100,51,48,82,70,9,37,4
+Waiters and Waitresses,1.8,20.5,8,29,83,22,6,29,67,57,2
+Logistics Engineers,1.8,21.2,4,100,33,58,81,69,14,34,4
+Electrical and Electronic Equipment Assemblers,1.8,28.6,4,15,13,59,13,21,74,55,2
+Semiconductor Processing Technicians,1.8,45.6,19,28,38,61,7,14,90,93,2
+"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",1.7,49.8,8,8,32,56,15,7,85,95,2
+"Cutters and Trimmers, Hand",1.7,72.2,0,0,7,7,1,12,75,67,1
+Printing Press Operators,1.6,16.4,18,40,23,59,48,44,82,96,2
+Electrical Engineers,1.6,19.1,28,84,29,65,85,57,27,68,4
+"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",1.6,40.4,6,15,14,61,10,31,78,82,2
+Aerospace Engineers,1.6,44.2,21,93,21,26,70,54,11,8,4
+Dancers,1.6,52.4,0,4,52,21,5,6,68,72,3
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",1.5,15.3,16,91,62,30,77,72,17,29,4
+"Library Science Teachers, Postsecondary",1.5,38.8,21,81,41,10,75,52,2,13,5
+"Loading and Moving Machine Operators, Underground Mining",1.5,53.6,2,2,11,63,5,10,73,70,2
+"Painting, Coating, and Decorating Workers",1.4,68.2,0,0,29,2,2,7,65,58,1
+"Pressers, Textile, Garment, and Related Materials",1.4,77.0,0,2,3,13,0,3,86,81,1
+Shampooers,1.3,12.4,14,14,70,31,11,30,53,48,2
+"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",1.2,36.4,21,71,14,89,32,4,61,55,2
+Laundry and Dry-Cleaning Workers,1.2,52.4,2,8,35,51,2,21,70,95,1
+Mechanical Engineering Technologists and Technicians,1.1,0.0,16,80,47,78,54,51,57,55,3
+"Ushers, Lobby Attendants, and Ticket Takers",1.1,34.4,11,17,82,1,5,49,40,52,2
+Credit Counselors,1.1,48.1,27,98,63,15,82,85,7,81,4
+Camera and Photographic Equipment Repairers,1.1,55.0,4,44,1,8,43,4,50,16,3
+Transportation Inspectors,1.0,0.0,27,61,37,71,70,36,45,41,4
+"Hotel, Motel, and Resort Desk Clerks",1.0,10.9,21,79,82,52,48,71,36,84,2
+Health Informatics Specialists,1.0,12.4,0,97,63,42,69,82,22,47,5
+Mechatronics Engineers,1.0,19.1,18,87,9,49,80,44,26,27,4
+"Geoscientists, Except Hydrologists and Geographers",1.0,37.2,11,82,8,18,67,53,35,15,5
+Industrial Machinery Mechanics,1.0,38.0,19,35,39,19,23,11,88,54,3
+Anthropologists and Archeologists,1.0,39.8,5,83,31,4,53,56,30,10,5
+Shoe and Leather Workers and Repairers,1.0,42.5,0,12,37,12,23,19,68,62,2
+Bioinformatics Scientists,1.0,45.9,42,100,24,27,82,51,12,17,5
+"Economics Teachers, Postsecondary",1.0,57.3,15,80,29,2,60,37,5,5,5
+"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",1.0,73.0,2,11,1,38,12,1,85,91,2
+"Camera Operators, Television, Video, and Film",0.8,0.4,6,79,71,46,22,56,69,57,3
+Team Assemblers,0.8,17.8,18,29,39,35,17,29,84,66,2
+Astronomers,0.8,41.6,6,81,35,3,65,44,15,11,5
+Fast Food and Counter Workers,0.8,51.4,2,10,73,31,17,15,44,91,1
+Budget Analysts,0.8,57.0,8,96,10,68,92,21,13,53,4
+Shoe Machine Operators and Tenders,0.8,58.6,9,9,16,25,8,38,72,82,2
+Climate Change Policy Analysts,0.8,65.2,7,100,22,9,41,61,2,2,5
+Helpers--Production Workers,0.8,73.0,4,13,15,28,6,3,90,92,2
+Models,0.8,76.8,13,33,7,1,2,2,51,3,2
+Electromechanical Equipment Assemblers,0.8,77.4,0,9,6,33,5,1,65,79,2
+"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",0.8,80.6,0,2,10,19,4,2,76,99,2
+Jewelers and Precious Stone and Metal Workers,0.7,1.5,7,29,31,61,49,23,45,35,3
+Pharmacy Aides,0.7,34.3,24,52,85,45,12,36,49,90,2
+Civil Engineers,0.6,9.0,7,82,20,60,66,75,15,32,4
+"Bus Drivers, Transit and Intercity",0.6,10.0,22,26,77,56,16,34,60,76,2
+"Bus Drivers, School",0.5,1.3,29,35,78,44,29,23,52,46,2
+Industrial Engineering Technologists and Technicians,0.5,15.1,11,78,14,73,75,35,50,63,3
+"Medical Scientists, Except Epidemiologists",0.5,25.2,18,86,54,66,81,46,27,76,5
+"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",0.5,50.5,7,7,19,43,16,38,68,94,2
+Historians,0.5,70.6,11,84,6,27,43,27,19,5,5
+Food Preparation Workers,0.5,71.7,2,6,35,26,1,8,55,71,2
+Music Directors and Composers,0.4,1.8,53,89,46,30,69,73,39,27,4
+"Cooks, Private Household",0.4,12.6,16,32,46,24,24,25,67,28,3
+Pharmacy Technicians,0.4,23.4,29,56,79,72,30,45,48,96,3
+Computer User Support Specialists,0.4,26.4,44,78,42,64,82,36,39,63,3
+Business Continuity Planners,0.4,27.1,15,100,45,37,59,79,2,22,4
+Regulatory Affairs Managers,0.4,31.2,12,100,28,43,63,82,4,26,4
+Baristas,0.4,34.8,11,16,76,5,9,43,66,77,1
+"Tailors, Dressmakers, and Custom Sewers",0.4,40.0,5,14,26,65,28,11,56,75,2
+"Environmental Scientists and Specialists, Including Health",0.4,44.5,3,97,27,18,44,68,30,12,4
+Parking Attendants,0.4,44.8,4,18,75,41,3,11,56,80,2
+Loan Interviewers and Clerks,0.4,50.3,19,100,44,40,89,57,11,84,3
+Food Cooking Machine Operators and Tenders,0.4,54.7,13,13,8,62,32,5,71,85,2
+Craft Artists,0.4,66.1,0,52,3,0,15,14,78,30,3
+"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",0.4,68.0,11,11,6,37,3,19,83,78,2
+"Welders, Cutters, Solderers, and Brazers",0.4,68.4,8,10,7,40,6,1,63,55,2
+Sewing Machine Operators,0.4,79.7,5,12,7,3,2,1,72,63,1
+Water and Wastewater Treatment Plant and System Operators,0.3,11.6,12,12,33,73,35,29,59,82,2
+Environmental Compliance Inspectors,0.3,25.8,17,73,45,8,44,59,36,16,4
+"Sociology Teachers, Postsecondary",0.3,42.8,14,73,50,5,63,39,3,15,5
+"Graders and Sorters, Agricultural Products",0.3,75.2,10,10,22,8,1,9,81,74,1
+Mathematicians,0.3,75.6,100,100,1,2,74,30,1,9,5
+Police Identification and Records Officers,0.2,0.0,8,62,59,36,45,54,58,31,3
+Manufacturing Engineers,0.2,0.2,4,91,44,63,67,70,40,39,4
+Medical Equipment Repairers,0.2,5.9,15,45,42,55,44,9,68,36,3
+"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",0.2,11.1,6,40,76,13,22,51,52,46,1
+Microsystems Engineers,0.2,17.0,23,79,28,39,74,43,39,26,5
+Automotive Engineers,0.2,20.0,36,96,33,40,64,78,29,25,4
+"News Analysts, Reporters, and Journalists",0.2,34.7,30,100,53,26,81,49,23,41,4
+Industrial Engineers,0.2,36.5,5,100,20,69,69,25,32,34,4
+Gambling Dealers,0.2,40.1,14,14,74,14,10,29,48,62,2
+"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",0.2,40.4,11,17,5,70,31,15,70,75,2
+Search Marketing Strategists,0.2,53.9,10,100,15,10,75,66,3,21,4
+Wind Energy Engineers,0.2,59.8,11,84,15,18,47,47,25,12,4
+Histology Technicians,0.2,70.0,0,25,13,58,26,3,57,100,3
+Industrial Ecologists,0.2,71.4,6,100,11,7,61,40,4,8,5
+Database Administrators,0.2,75.0,87,100,24,39,90,29,8,70,4
+Environmental Economists,0.2,77.0,21,100,5,1,66,32,1,7,5
+"Sewers, Hand",0.2,84.3,0,8,15,12,3,0,65,83,1
+Audiovisual Equipment Installers and Repairers,0.1,1.3,19,29,40,26,37,32,63,39,3
+Costume Attendants,0.1,6.6,11,42,67,28,13,45,66,44,2
+Mechanical Engineers,0.1,7.2,2,88,30,62,73,39,23,33,4
+Tellers,0.1,32.8,31,77,78,66,25,51,38,96,2
+Market Research Analysts and Marketing Specialists,0.1,57.4,0,100,13,18,78,55,3,26,4
+"Packers and Packagers, Hand",0.1,61.0,10,10,26,42,5,24,77,89,2
+"Glass Blowers, Molders, Benders, and Finishers",0.1,63.4,9,14,4,50,27,6,78,82,2
+"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",0.1,75.4,12,19,12,29,4,4,85,75,2
+Ophthalmic Laboratory Technicians,0.1,76.6,0,19,39,15,21,9,61,100,2
+"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",0.1,78.0,21,28,11,28,3,5,88,84,2
+"Postal Service Mail Sorters, Processors, and Processing Machine Operators",0.1,78.6,10,10,30,10,6,6,84,99,2
+Marine Engineers and Naval Architects,0.0,0.0,11,74,39,60,53,42,40,39,4
+Nanotechnology Engineering Technologists and Technicians,0.0,0.0,23,55,41,50,50,39,46,52,4
+Biologists,0.0,0.0,21,76,44,47,69,56,45,32,5
+Sound Engineering Technicians,0.0,0.0,7,78,65,30,48,55,43,52,3
+Chemists,0.0,0.1,8,68,29,64,68,37,50,47,4
+"Electrical and Electronics Repairers, Commercial and Industrial Equipment",0.0,0.1,18,44,49,43,49,36,66,69,3
+Cargo and Freight Agents,0.0,0.2,24,70,37,46,34,56,45,33,2
+Electrical and Electronic Engineering Technologists and Technicians,0.0,2.2,19,62,32,59,54,26,47,38,3
+Audio and Video Technicians,0.0,3.0,12,75,54,53,49,26,55,65,3
+Agricultural Engineers,0.0,3.2,7,78,24,47,57,48,34,25,4
+Molecular and Cellular Biologists,0.0,3.2,17,80,41,33,57,73,36,48,5
+"Environmental Science and Protection Technicians, Including Health",0.0,3.4,24,67,35,42,31,58,52,29,4
+Precision Agriculture Technicians,0.0,4.0,9,91,40,53,61,52,58,50,3
+Broadcast Technicians,0.0,6.6,29,76,21,64,42,39,54,53,3
+Microbiologists,0.0,6.8,8,71,46,70,58,43,46,80,4
+Agricultural Inspectors,0.0,7.7,8,50,43,68,52,58,54,88,2
+Robotics Technicians,0.0,7.9,34,50,20,71,46,23,67,56,3
+Demonstrators and Product Promoters,0.0,8.2,5,21,67,13,32,42,46,33,2
+Environmental Engineering Technologists and Technicians,0.0,13.8,11,71,22,64,34,44,49,50,4
+Soil and Plant Scientists,0.0,14.4,0,98,27,46,69,57,40,29,5
+Clinical Research Coordinators,0.0,16.0,15,90,75,38,64,50,23,49,4
+Automotive Engineering Technicians,0.0,17.3,6,50,30,49,28,23,65,57,3
+Commercial and Industrial Designers,0.0,18.0,0,93,24,56,56,50,27,43,4
+Log Graders and Scalers,0.0,18.6,0,42,10,51,52,45,66,81,2
+Fabric and Apparel Patternmakers,0.0,20.6,12,81,24,49,58,20,60,63,3
+"Inspectors, Testers, Sorters, Samplers, and Weighers",0.0,21.2,27,56,39,61,35,25,64,78,2
+Medical and Clinical Laboratory Technicians,0.0,25.4,0,43,65,44,24,40,57,99,3
+Electro-Mechanical and Mechatronics Technologists and Technicians,0.0,25.6,17,54,25,68,48,10,69,70,3
+Medical Dosimetrists,0.0,26.0,15,75,62,70,65,33,29,96,4
+Solar Sales Representatives and Assessors,0.0,26.7,0,92,56,26,40,70,22,21,3
+Food Science Technicians,0.0,26.9,29,43,41,76,51,34,34,87,3
+Telecommunications Engineering Specialists,0.0,27.2,32,89,42,40,34,57,35,24,3
+Online Merchants,0.0,28.4,36,90,52,43,70,65,20,54,4
+Financial Examiners,0.0,28.5,6,94,54,39,53,67,2,23,4
+Travel Agents,0.0,28.6,12,100,72,53,42,75,10,56,3
+"Computer, Automated Teller, and Office Machine Repairers",0.0,28.6,29,45,37,22,64,26,53,69,3
+Accountants and Auditors,0.0,29.6,12,100,48,54,62,73,7,56,4
+Interpreters and Translators,0.0,29.8,88,88,73,52,51,47,26,53,4
+Gambling Change Persons and Booth Cashiers,0.0,29.9,24,29,69,31,17,66,47,89,2
+Radio Frequency Identification Device Specialists,0.0,32.4,43,90,17,46,68,47,29,32,4
+"Mail Clerks and Mail Machine Operators, Except Postal Service",0.0,32.4,11,32,50,72,34,7,71,99,2
+Parking Enforcement Workers,0.0,32.8,18,46,56,23,31,60,56,91,2
+Histotechnologists,0.0,34.0,12,44,31,56,44,33,52,100,4
+Cytogenetic Technologists,0.0,34.2,21,64,42,74,68,22,42,98,4
+Librarians and Media Collections Specialists,0.0,36.2,16,91,71,6,37,49,38,31,5
+Special Effects Artists and Animators,0.0,37.8,5,100,26,54,55,40,28,41,4
+Materials Scientists,0.0,38.6,14,83,22,43,48,51,24,23,4
+Bioengineers and Biomedical Engineers,0.0,39.1,23,95,36,33,55,46,31,31,4
+"Family and Consumer Sciences Teachers, Postsecondary",0.0,39.9,20,88,49,26,66,60,19,45,5
+Computer Network Architects,0.0,41.4,39,94,36,47,53,64,26,55,4
+Survey Researchers,0.0,41.7,25,100,34,37,61,64,6,21,5
+Insurance Sales Agents,0.0,42.4,15,100,58,32,40,64,13,42,4
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",0.0,42.6,21,38,56,32,7,60,59,93,2
+Counter and Rental Clerks,0.0,43.9,26,81,78,17,23,61,42,54,2
+Photographic Process Workers and Processing Machine Operators,0.0,44.0,8,68,48,26,15,49,51,73,2
+Heavy and Tractor-Trailer Truck Drivers,0.0,44.0,19,37,3,73,42,5,71,71,2
+Bridge and Lock Tenders,0.0,44.6,29,29,8,59,28,42,50,73,2
+Gambling Cage Workers,0.0,44.7,39,45,60,56,11,61,44,96,2
+"Insurance Appraisers, Auto Damage",0.0,45.0,0,100,51,27,65,59,33,81,3
+Compliance Officers,0.0,45.2,45,91,75,25,46,74,34,84,4
+Art Directors,0.0,46.4,7,93,47,7,71,74,20,70,4
+Validation Engineers,0.0,47.5,50,90,33,35,48,59,23,36,4
+Musicians and Singers,0.0,47.8,24,57,64,2,2,29,54,38,4
+Regulatory Affairs Specialists,0.0,49.4,9,98,47,13,50,79,2,32,4
+Cytotechnologists,0.0,50.0,16,68,38,54,60,7,46,92,5
+Stockers and Order Fillers,0.0,50.3,11,25,49,9,7,17,78,59,2
+Hydrologists,0.0,51.3,12,88,11,15,50,58,37,19,5
+Amusement and Recreation Attendants,0.0,52.4,19,23,73,8,3,20,52,45,1
+Chemical Technicians,0.0,53.3,14,64,28,69,27,24,66,80,3
+"Credit Authorizers, Checkers, and Clerks",0.0,53.5,35,95,61,69,50,54,7,90,2
+Customs Brokers,0.0,56.7,27,100,48,53,55,71,7,87,3
+Food Batchmakers,0.0,56.8,10,13,35,74,7,7,67,99,2
+Computer Systems Analysts,0.0,57.4,59,91,61,44,58,41,26,81,3
+Broadcast Announcers and Radio Disc Jockeys,0.0,57.8,40,90,48,55,49,38,21,68,4
+Editors,0.0,58.0,35,94,24,36,52,64,18,44,4
+Postal Service Clerks,0.0,58.4,15,48,67,21,8,33,65,90,2
+Fuel Cell Engineers,0.0,59.2,24,73,12,35,32,47,33,23,4
+Appraisers of Personal and Business Property,0.0,59.6,14,100,14,39,33,46,36,23,4
+Couriers and Messengers,0.0,60.0,24,38,26,39,32,7,71,71,2
+Machinists,0.0,60.2,16,31,11,54,27,24,78,100,3
+"Shipping, Receiving, and Inventory Clerks",0.0,60.6,29,71,16,57,21,46,72,90,2
+"Eligibility Interviewers, Government Programs",0.0,61.2,40,96,65,25,48,55,9,60,3
+Intelligence Analysts,0.0,61.8,9,97,36,10,47,69,15,54,4
+Actuaries,0.0,62.6,0,100,19,21,62,51,1,27,4
+Order Clerks,0.0,62.6,43,100,73,16,22,68,30,65,2
+Cost Estimators,0.0,62.8,0,100,18,16,46,70,6,31,4
+Driver/Sales Workers,0.0,62.8,17,50,34,32,14,26,84,92,2
+Geographers,0.0,63.1,17,83,25,2,55,40,19,24,4
+"Compensation, Benefits, and Job Analysis Specialists",0.0,63.6,8,87,38,25,38,66,11,55,4
+Computer Systems Engineers/Architects,0.0,63.6,54,100,32,53,54,53,27,77,3
+Executive Secretaries and Executive Administrative Assistants,0.0,63.8,38,92,69,4,29,56,33,52,3
+Graphic Designers,0.0,65.6,0,100,42,7,33,66,20,51,4
+"Cooks, Restaurant",0.0,66.0,3,16,12,65,13,5,63,82,2
+Logistics Analysts,0.0,66.4,13,100,45,17,69,67,17,85,4
+Database Architects,0.0,66.4,76,100,21,35,68,53,6,50,4
+Insurance Underwriters,0.0,66.7,14,100,29,19,74,57,10,63,4
+Bill and Account Collectors,0.0,68.4,39,100,44,35,21,71,18,62,2
+New Accounts Clerks,0.0,68.6,28,84,79,29,17,61,22,81,3
+"Fine Artists, Including Painters, Sculptors, and Illustrators",0.0,69.9,0,85,2,1,42,4,61,23,3
+Computer and Information Research Scientists,0.0,70.0,38,88,10,22,72,31,17,29,5
+"Coil Winders, Tapers, and Finishers",0.0,70.6,22,22,13,44,11,9,79,75,2
+Bakers,0.0,71.0,15,38,27,47,23,20,54,81,2
+Agricultural Technicians,0.0,72.3,19,44,30,36,14,22,68,78,3
+Photonics Engineers,0.0,72.4,20,76,3,24,36,27,32,22,4
+Film and Video Editors,0.0,72.8,11,94,27,5,29,43,32,20,4
+Financial Quantitative Analysts,0.0,73.0,38,100,10,36,58,51,4,41,5
+Network and Computer Systems Administrators,0.0,73.0,54,92,52,10,59,26,36,57,4
+"Patternmakers, Metal and Plastic",0.0,73.2,9,22,5,53,12,5,62,66,3
+Textile Bleaching and Dyeing Machine Operators and Tenders,0.0,73.4,13,18,5,55,14,5,76,91,2
+"Tax Examiners and Collectors, and Revenue Agents",0.0,73.8,19,97,51,31,44,59,17,79,3
+Customer Service Representatives,0.0,73.8,14,100,62,18,21,73,34,86,2
+Biostatisticians,0.0,74.6,32,100,8,11,74,31,8,21,5
+"Human Resources Assistants, Except Payroll and Timekeeping",0.0,74.8,28,97,68,26,23,54,16,72,3
+Cashiers,0.0,75.7,14,28,53,6,9,15,43,50,2
+Computer Numerically Controlled Tool Operators,0.0,75.7,22,28,6,35,30,18,77,97,2
+Etchers and Engravers,0.0,75.7,0,27,15,20,11,10,70,70,2
+Traffic Technicians,0.0,76.2,11,81,19,29,50,40,51,82,3
+Receptionists and Information Clerks,0.0,77.4,20,87,77,16,27,42,29,77,2
+Archivists,0.0,77.7,8,92,26,9,29,50,48,50,5
+"Library Assistants, Clerical",0.0,78.4,33,74,74,7,19,22,48,70,2
+Operations Research Analysts,0.0,78.8,26,100,10,14,53,36,3,17,5
+Atmospheric and Space Scientists,0.0,78.8,17,96,19,19,60,42,6,42,4
+Computer Network Support Specialists,0.0,79.0,46,81,31,44,53,27,41,72,4
+"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.0,79.2,13,19,1,12,2,30,71,74,2
+Judicial Law Clerks,0.0,79.5,14,90,20,30,48,21,4,27,5
+"Coin, Vending, and Amusement Machine Servicers and Repairers",0.0,79.8,32,32,14,7,40,2,75,71,2
+"Meter Readers, Utilities",0.0,80.4,33,54,18,55,15,21,71,98,2
+Video Game Designers,0.0,80.6,33,100,19,10,46,61,9,45,4
+Paralegals and Legal Assistants,0.0,81.2,20,85,38,24,37,34,15,42,3
+Gambling and Sports Book Writers and Runners,0.0,81.2,23,31,70,13,3,26,37,98,2
+Geodetic Surveyors,0.0,81.5,19,88,7,15,59,13,51,51,4
+Computer Hardware Engineers,0.0,82.2,55,91,4,20,59,37,20,43,4
+Business Intelligence Analysts,0.0,82.8,39,100,8,17,53,42,1,31,4
+Telemarketers,0.0,82.8,61,100,79,2,4,72,12,93,2
+Quality Control Analysts,0.0,83.7,21,83,30,55,37,12,46,69,3
+Photonics Technicians,0.0,83.9,11,38,7,36,17,16,64,76,3
+"Production, Planning, and Expediting Clerks",0.0,84.1,27,92,9,58,58,18,29,68,2
+Machine Feeders and Offbearers,0.0,84.7,9,9,2,31,0,2,72,91,2
+"Title Examiners, Abstractors, and Searchers",0.0,84.9,21,93,13,63,60,18,20,81,2
+Information Security Analysts,0.0,85.0,35,96,10,33,47,32,15,37,4
+Document Management Specialists,0.0,85.9,22,100,23,15,33,64,25,59,4
+"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",0.0,86.1,9,9,8,16,1,1,75,95,2
+Appraisers and Assessors of Real Estate,0.0,86.2,2,96,3,2,43,35,23,30,4
+Postal Service Mail Carriers,0.0,86.7,21,26,22,22,9,4,77,83,2
+"Textile Cutting Machine Setters, Operators, and Tenders",0.0,86.8,11,21,5,14,4,6,79,85,2
+Statisticians,0.0,87.0,58,100,1,12,57,20,0,20,5
+Medical Secretaries and Administrative Assistants,0.0,87.0,33,100,76,15,21,23,27,66,2
+Motion Picture Projectionists,0.0,87.2,9,27,2,11,20,5,53,58,2
+Information Security Engineers,0.0,87.7,35,100,9,34,39,54,14,55,4
+Refuse and Recyclable Material Collectors,0.0,87.8,18,21,0,19,5,2,80,89,2
+Biological Technicians,0.0,88.2,20,63,2,19,24,2,56,45,4
+File Clerks,0.0,88.3,68,91,60,11,7,43,41,67,2
+Web Developers,0.0,89.1,87,100,9,21,62,44,10,61,3
+"Model Makers, Metal and Plastic",0.0,89.1,13,19,0,6,12,0,73,87,3
+Remote Sensing Scientists and Technologists,0.0,89.8,0,91,9,15,54,40,19,60,4
+"Geological Technicians, Except Hydrologic Technicians",0.0,90.1,5,73,4,37,36,17,49,72,4
+"Switchboard Operators, Including Answering Service",0.0,90.1,52,74,72,9,19,13,16,56,2
+"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.0,90.4,38,90,59,14,15,20,24,48,2
+Computer Numerically Controlled Tool Programmers,0.0,91.0,71,89,4,57,40,4,58,93,2
+Library Technicians,0.0,91.3,38,75,66,7,23,6,53,83,3
+Web Administrators,0.0,91.6,83,100,7,19,59,45,15,68,4
+Correspondence Clerks,0.0,92.7,96,96,52,31,44,31,15,95,2
+Software Developers,0.0,93.2,79,95,9,19,49,31,9,44,4
+"Court, Municipal, and License Clerks",0.0,93.8,44,96,66,15,20,29,24,82,2
+Gem and Diamond Workers,0.0,94.0,0,46,3,18,6,9,51,88,3
+"Office Machine Operators, Except Computer",0.0,94.4,29,50,25,4,8,19,50,67,2
+Prepress Technicians and Workers,0.0,94.6,6,81,17,10,16,45,37,93,3
+"Poets, Lyricists and Creative Writers",0.0,95.0,89,89,6,0,45,18,12,34,4
+Data Warehousing Specialists,0.0,95.2,89,100,9,3,44,34,1,42,4
+Telephone Operators,0.0,95.6,84,95,67,32,14,13,20,97,2
+"Office Clerks, General",0.0,96.2,36,79,58,18,4,24,28,73,2
+Clinical Data Managers,0.0,96.5,28,100,23,11,32,47,5,58,4
+Insurance Claims and Policy Processing Clerks,0.0,96.6,67,100,53,9,25,41,17,95,2
+Statistical Assistants,0.0,96.8,83,96,17,8,43,45,9,63,4
+Civil Engineering Technologists and Technicians,0.0,96.9,18,100,21,30,42,34,28,67,3
+Bioinformatics Technicians,0.0,97.0,77,97,16,23,42,22,5,48,4
+Medical Transcriptionists,0.0,97.4,82,93,31,54,17,1,31,86,3
+Cartographers and Photogrammetrists,0.0,97.6,4,100,25,21,35,30,25,56,4
+Social Science Research Assistants,0.0,97.8,42,91,4,1,26,15,5,35,4
+Surveying and Mapping Technicians,0.0,98.2,9,91,19,30,40,25,44,87,3
+Brokerage Clerks,0.0,98.2,53,100,49,26,25,27,13,92,3
+Desktop Publishers,0.0,98.6,32,97,29,3,36,30,33,60,3
+Computer Programmers,0.0,98.7,90,100,10,5,29,17,15,44,4
+Legal Secretaries and Administrative Assistants,0.0,98.8,39,100,46,6,8,19,28,61,3
+Mechanical Drafters,0.0,98.9,7,93,13,13,36,9,25,52,3
+Tax Preparers,0.0,99.4,25,100,34,14,19,38,8,65,3
+Software Quality Assurance Analysts and Testers,0.0,99.4,81,95,12,19,36,40,10,78,4
+Electrical and Electronics Drafters,0.0,99.4,19,96,16,24,40,21,26,64,3
+Architectural and Civil Drafters,0.0,99.8,12,96,20,20,30,33,23,65,3
+Remote Sensing Technicians,0.0,99.8,10,100,5,5,38,27,35,74,4
+Technical Writers,0.0,99.8,47,93,1,6,37,32,14,74,4
+Credit Analysts,0.0,99.9,11,100,21,5,28,29,6,58,4
+Geographic Information Systems Technologists and Technicians,0.0,99.9,19,100,13,12,36,20,17,89,3
+Payroll and Timekeeping Clerks,0.0,99.9,68,100,39,10,19,6,18,79,3
+Court Reporters and Simultaneous Captioners,0.0,100.0,92,100,12,3,10,0,28,84,3
+Billing and Posting Clerks,0.0,100.0,69,86,21,3,22,16,18,78,3
+"Bookkeeping, Accounting, and Auditing Clerks",0.0,100.0,60,100,9,17,17,20,17,86,3
+Data Entry Keyers,0.0,100.0,86,93,18,22,24,13,33,98,2
+Word Processors and Typists,0.0,100.0,70,78,30,3,2,15,31,89,2
+Proofreaders and Copy Markers,0.0,100.0,95,100,1,1,10,0,11,80,4
