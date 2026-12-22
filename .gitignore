@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+# 渲染产物
+dist/
+film/out*/
+film/*.wav
+film/*.mp4
+film/sim7.bin
+film/sim7.json
+film/flags/src/
+film/flags/out/
+film/flags/*.png
+# 私密文件
+.env*
+*.pem
+*.key

@@ -1,0 +1,24 @@
+请把 video.mp4 上传到我的 YouTube 频道，按下面的内容填写。
+上传后先设为"不公开（Unlisted）"，把链接发给我，等我确认后再改成公开。
+
+【视频文件】video.mp4（1920x1080，49.6 秒，有配乐）
+【封面】cover.jpg（1280x720）
+
+【标题】
+用 0 和 1 拼出 49 面亚洲旗帜 | 49 Flags of Asia in Binary Code
+
+【简介】
+7000 多个 0 和 1，跟着鼓点拼出 49 面亚洲旗帜。
+动画和配乐均由代码生成，与 AI（Claude）合作完成。
+
+Thousands of 0s and 1s assemble into 49 flags of Asia, one on every beat.
+Animation and music generated entirely with code, made with AI (Claude).
+
+#Flags #Asia #CreativeCoding
+
+【标签】
+亚洲国旗, 国旗, 二进制, 代码动画, flags of asia, binary, creative coding, motion graphics
+
+【设置】
+面向儿童：否
+公开范围：不公开（Unlisted）

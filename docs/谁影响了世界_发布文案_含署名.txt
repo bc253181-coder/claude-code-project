@@ -1,0 +1,50 @@
+【标题】
+谁影响了 21 世纪？全片只用 0 和 1 拼成 | Who Shaped the 21st Century? Made of 0s and 1s
+
+【简介】（整段复制，署名部分不要删）
+21 世纪，谁影响了世界？
+每一张面孔、每一个字，都由 0 和 1 组成。
+每个人物最后出现的那串绿色数字，是一个改变世界的年份，你能认出几个？
+
+影响有好有坏，历史仍在书写。
+人物为个人选择，排序不分先后，入选不代表赞同或褒扬。
+
+画面动画和配乐由代码生成，与 AI（Claude）合作完成。
+
+Who shaped the 21st century?
+Every face and every word in this film is built from 0s and 1s.
+The green number at the end of each segment is a year that changed the world, written in binary. How many can you decode?
+
+Influence cuts both ways. History is still being written.
+This is a personal selection in no particular order. Inclusion is not endorsement.
+
+Animation and music generated with code, made with AI (Claude).
+
+图片来源 / Photo credits (via Wikimedia Commons; backgrounds removed, recolored and converted to binary digits):
+- Steve Jobs: Matthew Yohe, CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0
+- Mark Zuckerberg: Anthony Quintano, CC BY 2.0, https://creativecommons.org/licenses/by/2.0
+- Sam Altman: TechCrunch, CC BY 2.0, https://creativecommons.org/licenses/by/2.0
+- Vladimir Putin: Presidential Press Service of Russia, CC BY 4.0, https://creativecommons.org/licenses/by/4.0
+- Xi Jinping: Palácio do Planalto, CC BY 2.0, https://creativecommons.org/licenses/by/2.0   （A 版没有习近平，发 A 版时删掉这一行）
+- Donald Trump: Daniel Torok / White House, Public domain
+- Elon Musk: U.S. Air Force / Trevor Cokley, Public domain
+- Bill Gates: U.S. Department of Health and Human Services, Public domain
+- George W. Bush: Eric Draper, Public domain
+The people and photographers shown or credited do not endorse this video.
+This video is shared under CC BY-SA 3.0.
+
+#21stCentury #BinaryArt #CreativeCoding
+
+【标签】
+21世纪, 影响世界的人, 世界历史, 二进制, 代码动画, 数字艺术, 卡点视频, 乔布斯, 马斯克, 比尔盖茨, 21st century, who shaped the world, world history, binary art, binary code, creative coding, motion graphics, ascii art, steve jobs, elon musk, bill gates
+
+【照片原始页面】（自己留底，不用发）
+Jobs       https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010-CROP.jpg
+Zuckerberg https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg
+Altman     https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg
+Putin      https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_(18-06-2023)_(cropped).jpg
+Xi         https://commons.wikimedia.org/wiki/File:Xi_Jinping_2019.jpg
+Trump      https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg
+Musk       https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg
+Gates      https://commons.wikimedia.org/wiki/File:Bill_Gates_2018.jpg
+Bush       https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg

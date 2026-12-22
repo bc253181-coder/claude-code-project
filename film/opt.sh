@@ -1,0 +1,1 @@
+i=0; for o in "3.1 2." "11. 7." "20. 3." "31. 14." "42. 25." "57. 9." "68. 33." "80. 50."; do set -- $o; sed "s/OX/$1/;s/OZ/$2/" m.tpl > sh/mountain.glsl; node render.js still 4 | grep -v GL|grep -v pts; mv out/s_4.jpg out/m$i.jpg; i=$((i+1)); done
