@@ -15,6 +15,7 @@
 | 影子没有国籍 | `engine7.js`、`sim7.js` | `audio7.py` | `full7.sh` |
 | 水位 | `engine8.js`、`data8/` | `audio8.py` | `full8.sh` |
 | 烟雨江南 | `engine9.js`、`ink9.js`、`assets9.js` | `audio9.py` | `full9.sh` |
+| 座次 | `engine10.js`、`data10.py`、`data10.json` | `audio10.py` | `full10.sh` |
 
 源文件都在 `film/`，发布文案在 `docs/`。成片和逐帧图片是渲染产物，不在仓库里。
 
