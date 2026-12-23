@@ -17,3 +17,8 @@ film/flags/*.png
 .env*
 *.pem
 *.key
+# 挂科预报的原始数据和中间文件
+pass-predictor/raw/
+pass-predictor/feat.csv
+pass-predictor/ref.json
+pass-predictor/t.html
