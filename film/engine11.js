@@ -68,6 +68,39 @@ const P=(a,e,n,l,s)=>{num(n,120,322,44,win(b,a+.3,e-.1),{c:2});say(b,a+.5,e-.1,l
 P(93,99,'1',['发烧、咳嗽、喘不上气？','戴好口罩，尽早就医。'],['主动告诉医生：','最近去过哪里，接触过什么人和动物']);P(99,104,'2',['碰过动物，','马上洗手。'],['生病的动物，不要碰']);P(104,109.5,'3',['驼奶煮开再喝，','肉要熟透再吃。'],['煮沸几分钟，就能灭活病毒']);P(109.5,115.5,'4',['老人和慢性病人，','离骆驼远一点。'],['有糖尿病、肾病、慢性肺病的人','感染后更容易变成重症']);
 say(b,116.2,125.4,['源头还在查。'],null,{y:500,sz:84});say(b,118.2,125.4,['手，今天就能洗。'],null,{y:618,sz:84});
 ['信息截至 2026 年 12 月 23 日，请以官方最新通报为准','来源：世界卫生组织疾病暴发新闻 DON638','乌鲁木齐市人民政府 12 月 18 日通报'].forEach((s,i)=>tx(s,122,760+i*44,28,Math.min(ram(b,120.6+i*.2,121.6+i*.2),1-ram(b,125,125.8)),{w:400,f:'SC',c:1}));}
+// 双语字幕：中文在上，英文在下
+const E=(s,px,py,sz,k,o={})=>tx(s,px,py,sz,k,{f:'IT',w:500,c:1,...o});
+// 一组：中文标题、英文标题、中文小字、英文小字；y 为首行基线
+const duo=(b,a,e,y,zh,en,sz=76,sub=[],se=[],x0=120)=>{let i=0;for(const l of zh){tx(l,x0,y,sz,win(b,a+.35*i++,e));y+=sz*1.32}y+=-sz*1.32+58;for(const l of en){E(l,x0,y,34,win(b,a+.35+.2*i++,e),{c:0});y+=43}y+=sub.length?19:0;for(const l of sub){tx(l,x0,y,32,win(b,a+.4+.2*i++,e),{w:400,f:'SC',c:1});y+=45}y-=sub.length?1:0;for(const l of se){E(l,x0,y,26,win(b,a+.4+.2*i++,e));y+=35}};
+function hudEN(b){
+duo(b,.7,9.9,400,['十一月，乌鲁木齐。'],['Urumqi, November.']);duo(b,3.4,9.9,580,['三个人因为肺炎，','住进了医院。'],['Three people hospitalized with pneumonia.']);
+{const k=win(b,0,21.6)*.9;tx('X 光示意图，非患者影像',120,H-78,24,k,{w:400,f:'SC',c:1});E('Illustration, not patient imaging',120,H-46,22,k)}
+[['11.17','第一个人住院','First patient hospitalized'],['11.30','测出病毒的基因序列','Viral gene sequences detected'],['12.02','一人去世','One patient dies'],['12.17','专家组确诊，共 3 例','Experts confirm three cases']].forEach((r,i)=>{const t=10.6+[0,2.4,5.6,7.6][i],k=win(b,t,21.8),y=250+i*104,c=i==2?2:0;num(r[0],120,y,50,k,{c});tx(r[1],282,y-3,38,k,{w:400,f:'SC',c});E(r[2],283,y+34,25,k,{c:i==2?2:1})});
+duo(b,19,21.9,710,['从住院到确诊，三十天。'],[],58);E('Thirty days from admission to confirmation',120,762,31,win(b,19.4,21.9),{c:0});
+num('MERS',112,370,230,win(b,23.4,31.8));tx('中东呼吸综合征',122,448,50,win(b,24.2,31.8),{w:700,f:'SC'});E('Middle East respiratory syndrome',122,496,34,win(b,24.4,31.8),{c:0});
+duo(b,26.6,31.9,620,['中国第一次出现','查不到旅行来源的病例。'],['China’s first cases with no known travel link'],56,['2015 年那一例，由韩国疫情的旅客带入'],['The 2015 case was a traveler from South Korea’s outbreak']);
+{const k=win(b,33.2,41.8);tx('已确诊的人里，约',120,150,62,k);num('37%',640,150,130,win(b,33.8,41.8),{c:2});tx('去世',912,150,62,k);E('About 37% of confirmed patients died',122,208,34,win(b,34.2,41.8),{c:0});tx('全球 2649 例确诊，967 人死亡。轻症容易漏查，真实比例可能更低。',120,272,32,win(b,35.2,41.8),{w:400,f:'SC',c:1});E('2,649 cases and 967 deaths worldwide. Mild cases are easily missed, so the true rate may be lower.',122,312,26,win(b,35.4,41.8))}
+tx('没有获批的疫苗，也没有特效药。',W-120,960,58,win(b,37.8,41.8),{al:'right'});E('No licensed vaccine. No specific treatment.',W-128,1014,34,win(b,38.1,41.8),{al:'right',c:0});
+duo(b,42.8,46.9,470,['已知的源头，','是骆驼。'],['The known source is camels.']);
+duo(b,47,51.3,400,['可这三个人，','都没报告接触过骆驼。'],['Yet none of the three reported','any contact with camels.'],66,['发病前 14 天没离开过乌鲁木齐','彼此之间也没查到关联'],['None left Urumqi in the 14 days before falling ill','No link between them has been found']);
+num('99.87%',114,450,170,win(b,51.4,55.0));{const k=win(b,51.9,55);tx('与哈萨克斯坦骆驼身上的病毒基因相似',120,524,36,k,{w:700,f:'SC'});E('genetic match with virus from camels in Kazakhstan',121,570,29,k,{c:0});tx('相似，不等于就是从那里来的',120,640,32,k,{w:400,f:'SC',c:1});E('A match alone does not prove where it came from',121,680,26,k)}
+{const k=win(b,55.4,58.9,1.2);tx('来源不明',W/2,590,190,k,{al:'center',ls:18});E('SOURCE UNKNOWN',W/2+6,690,46,win(b,55.9,58.9,1.2),{al:'center',ls:13,c:0})}
+duo(b,59.3,61.9,150,['它会变成下一个新冠吗？'],['Could it become the next COVID?'],66);
+duo(b,62,69.8,150,['目前看，可能性低。'],['For now, that looks unlikely.'],66,['过去的疫情里，平均 100 个病人只再传给约 45 人。一轮比一轮少，容易自己断掉。'],['In past outbreaks, 100 patients infected about 45 others on average. Each round shrinks, so it tends to die out.']);
+{const g=GR.fade;if(b>61.6&&b<70)g.gen.forEach((n,i)=>{const v=v3(g.cx[i],0,1.0).project(cam);num(String(n),(v.x*.5+.5)*W,(.5-v.y*.5)*H+50,56,Math.min(ram(b,62.3+i*.95,63+i*.95),1-ram(b,69.4,70)),{al:'center'})});const k=win(b,63,69.8);tx('传播数据：沙特 2013 至 2014 年病例的估算，PNAS，2016',W-64,H-78,24,k,{w:400,f:'SC',c:1,al:'right'});E('Estimate from Saudi cases, 2013–2014. PNAS, 2016',W-64,H-46,22,k,{al:'right'})}
+duo(b,70.5,74.2,400,['真正要防的，','是医院里没认出来的','那一个。'],['The real danger is the one patient','a hospital fails to recognize.'],70);
+{const k=win(b,74.5,80.9);tx('2015 年，韩国',120,270,46,k,{w:700,f:'SC'});tx('一个人带回病毒',120,336,46,k,{w:700,f:'SC'});E('South Korea, 2015: one traveler',121,390,32,k,{c:0});E('brought the virus home',121,431,32,k,{c:0});num(String(Math.round(mix(1,186,ram(b,74.8,77.8)))),112,624,190,k);tx('人感染',440,586,46,k,{w:700,f:'SC'});E('infected',441,624,32,k,{c:0});const j=win(b,78,80.9);num('38',114,790,130,j,{c:2});tx('人去世',290,752,46,j,{w:700,f:'SC',c:2});E('died',291,790,32,j,{c:2})}
+duo(b,81.4,89.7,290,['这一次，查到','367 名接触者。'],['This time, 367 contacts were traced.'],70);
+duo(b,84.4,89.7,555,['目前没有发现新的感染。'],['No new infections found so far'],54,['截至 12 月 16 日：','281 人观察期满，86 人还在观察','调查没结束，不排除有漏掉的病例'],['As of Dec 16: 281 cleared, 86 still monitored','Missed cases cannot be ruled out']);
+duo(b,90.4,92.8,520,['那我们该做什么？'],['So what should we do?'],80);
+const P=(a,e,n,...r)=>{num(n,120,292,44,win(b,a+.3,e-.1),{c:2});duo(b,a+.4,e-.1,396,...r)};
+P(93,99,'1',['发烧、咳嗽、喘不上气？','戴好口罩，尽早就医。'],['Fever, cough, short of breath?','Wear a mask and see a doctor early.'],70,['主动告诉医生：','最近去过哪里，接触过什么人和动物'],['Tell them where you have been, and which','people and animals you have been near']);
+P(99,104,'2',['碰过动物，','马上洗手。'],['Touched an animal?','Wash your hands right away.'],70,['生病的动物，不要碰'],['Do not touch sick animals']);
+P(104,109.5,'3',['驼奶煮开再喝，','肉要熟透再吃。'],['Boil camel milk before drinking.','Cook meat all the way through.'],70,['煮沸几分钟，就能灭活病毒'],['A few minutes of boiling inactivates the virus']);
+P(109.5,115.5,'4',['老人和慢性病人，','离骆驼远一点。'],['Older or chronically ill?','Keep away from camels.'],70,['有糖尿病、肾病、慢性肺病的人','感染后更容易变成重症'],['Diabetes, kidney and chronic lung disease','raise the risk of severe illness']);
+duo(b,116.2,125.4,350,['源头还在查。'],['The source is still being traced.'],84);duo(b,118.2,125.4,530,['手，今天就能洗。'],['You can wash your hands today.'],84);
+const z=i=>Math.min(ram(b,120.6+i*.2,121.6+i*.2),1-ram(b,125,125.8));['信息截至 2026 年 12 月 23 日，请以官方最新通报为准','来源：世界卫生组织疾病暴发新闻 DON638','乌鲁木齐市人民政府 12 月 18 日通报'].forEach((s,i)=>tx(s,122,700+i*42,27,z(i),{w:400,f:'SC',c:1}));['As of 23 December 2026. Check the latest official notices.','Sources: WHO Disease Outbreak News DON638;','Urumqi Municipal Government notice, 18 December'].forEach((s,i)=>E(s,122,840+i*34,24,z(i+1)));}
+const HUD=location.hash=='#en'?hudEN:hud;
 window.frame=t=>{const b=t/BT,s=SH.find(s=>b<s[1])||SH[SH.length-1];for(const k in GR)GR[k].visible=k==s[2];const ref=PO(b,t,GR[s[2]],s);inv=ram(b,LIT-.25,LIT+.35);
 const m=Math.min(ram(b,s[0]-(s[0]?.05:.6),s[0]+.75),s[1]>=126?1-ram(b,125,126):1-ram(b,s[1]-.35,s[1]));const co=X.co.uniforms;GR[s[2]].traverse(q=>{if(q.isMesh)q.material.uniforms.uG.value.w*=m});
-X.draw(sc,cam,{ref,t,inv,lc:s[2]=='hund'||s[2]=='fade'?[.5,.45]:[.66,.5]});x.filter='none';x.drawImage(X.r.domElement,0,0);hud(b);const e=ram(b,125.1,126);if(e>0){x.fillStyle=`rgba(4,9,13,${e})`;x.fillRect(0,0,W,H)}return cv.toDataURL('image/jpeg',.93).split(',')[1]};
+X.draw(sc,cam,{ref,t,inv,lc:s[2]=='hund'||s[2]=='fade'?[.5,.45]:[.66,.5]});x.filter='none';x.drawImage(X.r.domElement,0,0);HUD(b);const e=ram(b,125.1,126);if(e>0){x.fillStyle=`rgba(4,9,13,${e})`;x.fillRect(0,0,W,H)}return cv.toDataURL('image/jpeg',.93).split(',')[1]};
