@@ -19,6 +19,7 @@
 | 烟雨江南 | `engine9.js`、`ink9.js`、`assets9.js` | `audio9.py` | `full9.sh` |
 | 座次 | `engine10.js`、`data10.py`、`data10.json` | `audio10.py` | `full10.sh` |
 | 来源不明 | `engine11.js`、`xr11.js`、`mod11.js` | `audio11.py` | `full11.sh`，中英双语 `full11en.sh` |
+| 你们的生命不会呐喊吗？ | `engine12.js`、`wood12.js` | `audio12.py` | `full12.sh` |
 
 短片的源文件都在 `film/`，发布文案在 `docs/`。成片和逐帧图片是渲染产物，不在仓库里。
 
@@ -27,7 +28,7 @@
 需要 Node.js、Playwright（带 Chromium）、Python 3（numpy）、ffmpeg。
 
 ```bash
-cd film && npm ci && mkdir -p out out2 out3 out4 out5 out6 out7 out9 ../dist
+cd film && npm ci && mkdir -p out out2 out3 out4 out5 out6 out7 out9 out12 ../dist
 ```
 
 以《影子没有国籍》为例，先模拟人群，再渲染全片，成片输出到 `dist/`：
