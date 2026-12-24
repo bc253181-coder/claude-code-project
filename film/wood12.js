@@ -21,7 +21,7 @@ float shd(vec3 W,vec3 n){if(uShOn<.5)return 1.;vec4 q=uSM*vec4(W+n*.02,1.);vec3 
 float lit(vec3 W,vec3 n,float a){float d=max(dot(n,normalize(uL)),0.);float L=uAmb*(.75+.25*n.y)+uKey*d*shd(W,n);for(int i=0;i<4;i++){if(float(i)>=uLn)break;vec3 l=uLp[i].xyz-W;float r=dot(l,l);L+=uLp[i].w*(.25+.75*max(dot(n,normalize(l)),0.))/(1.+r);}return L*a;}
 float dark(){vec2 q=gl_FragCoord.xy/R;return mix(1.,smoothstep(uDk.x,uDk.y,q.y),uDk.z)*mix(1.,smoothstep(uDk.w,uDk.w-.35,abs(q.x-.5)*2.),step(.001,uDk.w));}`;
 const PAL=`const vec3 INK=vec3(.058,.052,.050),PAP=vec3(.925,.892,.828);uniform float uCol;vec3 pal(float k){vec3 c=k<1.5?vec3(.965,.765,.185):k<2.5?vec3(.925,.485,.525):k<3.5?vec3(.510,.755,.640):k<4.5?vec3(.500,.690,.835):vec3(.945,.590,.270);return mix(PAP,c,uCol);}`;
-const FS=NO+LT+PAL+`in vec3 vP,vN,vQ,vC,vW;in vec2 vU;flat in float vM,vI;layout(location=0)out vec4 O;layout(location=1)out vec4 G;uniform float T,uPx,uBoil,uCv;uniform vec4 uSky,uMo;float bo;
+const FS=NO+LT+PAL+`in vec3 vP,vN,vQ,vC,vW;in vec2 vU;flat in float vM,vI;layout(location=0)out vec4 O;layout(location=1)out vec4 G;uniform float T,uPx,uBoil,uCv;uniform vec4 uSky,uMo;uniform float uEv[48];float bo;
 bool m(float k){return abs(vM-k)<.5;}
 float tp(float i,float a,float S,float f0){float x=a/(S*22.)+h1(vec2(i,f0))*17.;float j=floor(x),f=x-j,r=h1(vec2(i*1.7+f0,j+bo));return smoothstep(0.,.14,f)*smoothstep(1.,.58+.25*r,f)*(.72+.56*r);}
 float cut(float s,float a,float L,float w,float ds){ds=max(ds,1e-6);float lv=log2(ds*uPx*w),fl=floor(lv),fr=lv-fl,S=exp2(fl);
@@ -32,10 +32,11 @@ return max(smoothstep(he+aw,he-aw,de)*smoothstep(0.,aw*1.6,he),smoothstep(ho+aw,
 void main(){bo=m(9.)?floor(uBoil*.5):uBoil;vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;vec3 V=normalize(eye-vW),P=vP,q=vQ;float a=vC.x,D=length(eye-vW),L,v,s,al,w=1.;
 float th=atan(P.x,P.z);
 if(m(9.)){vec2 p=gl_FragCoord.xy/R*vec2(R.x/R.y,1.),mo=uMo.xy*vec2(R.x/R.y,1.);float d=length(p-mo),an=atan(p.y-mo.y,p.x-mo.x);
- if(uSky.x<.5){L=uSky.y+uSky.z*exp(-max(d-uMo.z,0.)*uSky.w);s=d;al=an*d;if(d<uMo.z){L=.97-.35*smoothstep(.45,.75,fb((p-mo)*26.+3.));}}
+ if(uSky.x>2.5){float h=clamp(d/1.9,0.,1.)*46.9;int i=int(h);float e=mix(uEv[i],uEv[i+1],fract(h));L=uSky.y+uSky.z*e*(1.-.42*clamp(d,0.,1.));s=d;al=an*d;}
+ else if(uSky.x<.5){L=uSky.y+uSky.z*exp(-max(d-uMo.z,0.)*uSky.w);s=d;al=an*d;if(d<uMo.z){L=.97-.35*smoothstep(.45,.75,fb((p-mo)*26.+3.));}}
  else if(uSky.x<1.5){L=uSky.y+uSky.z*pow(1.-gl_FragCoord.y/R.y,uSky.w);s=p.y+.02*sin(p.x*5.);al=p.x;}
  else{L=uSky.y+uSky.z*exp(-max(d-uMo.z,0.)*uSky.w)*(.72+.28*sin(an*46.+sin(an*17.)*2.));s=an*.6;al=d*.6;if(d<uMo.z)L=1.;}
- L*=dark();L=mix(L,1.2,uCv);v=cut(s,al,L,1.15,m(9.)&&uSky.x>1.5?max(.6/(d*R.y),1e-5):1./R.y);O=vec4(mix(INK,PAP,v),0.);G=vec4(.5,.5,1.,1000.);return;}
+ L*=dark();L=mix(L,1.2,uCv);v=cut(s,al,L,1.15,uSky.x>1.5&&uSky.x<2.5?max(.6/(d*R.y),1e-5):1./R.y);O=vec4(mix(INK,PAP,v),0.);G=vec4(.5,.5,1.,1000.);return;}
 if(m(1.)||m(3.)){vec3 t=normalize(cross(vec3(0,1,0),n)+1e-4);float fo=m(1.)?sin(th*9.+P.y*2.2+vI*6.)*.5+sin(th*21.+P.y*5.+vI*3.)*.25:sin(th*34.+P.y*3.)*.35;n=normalize(n+t*fo*(m(1.)?.42:.25));}
 L=lit(vW,n,a);if(m(3.)){vec3 h=normalize(normalize(uL)+V);L+=uKey*.42*pow(max(1.-abs(n.y-h.y+.05+.06*sin(th*40.)),0.),14.)*step(0.,dot(n,uL)+.35)*shd(vW,n);}
 L+=uRim*pow(1.-clamp(dot(n,V),0.,1.),2.6)*(m(1.)||m(3.)||m(4.)?1.:.0)*(.4+.6*max(dot(n,normalize(uL)*vec3(1,1,-1)),0.));
@@ -68,7 +69,7 @@ vec3 wh=c*(.965+.05*ns(p*vec2(.9,.22))*1.+.03*(fb(p*.006)-.5));wh=mix(wh,INK,ste
 c=mix(INK*.55,c,uFade);O=vec4(c,1);}`;
 export class Wood{constructor(cv,W,H){this.W=W;this.H=H;const r=this.r=new T.WebGLRenderer({canvas:cv,preserveDrawingBuffer:true,antialias:false});r.setSize(W,H,false);r.autoClear=false;r.outputColorSpace=T.LinearSRGBColorSpace;T.ColorManagement.enabled=false;
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),V4=()=>new T.Vector4;this.A=new T.WebGLRenderTarget(W,H,{count:2,type:T.HalfFloatType,minFilter:T.LinearFilter,magFilter:T.LinearFilter,samples:4});this.S=new T.WebGLRenderTarget(2048,2048,{type:T.FloatType,format:T.RedFormat,minFilter:T.NearestFilter,magFilter:T.NearestFilter});
-const v=x=>({value:x});const U=this.U={T:v(0),uWind:v(1),uL:v(V(-.5,.8,.5)),eye:v(V()),uKey:v(1),uAmb:v(.05),uRim:v(0),uFog:v(0),uFs:v(10),uFogL:v(0),uShOn:v(1),uSM:v(new T.Matrix4),tS:v(this.S.texture),uLp:v([V4(),V4(),V4(),V4()]),uLn:v(0),uDk:v(V4()),R:v(new T.Vector2(W,H)),uCol:v(1),uPx:v(10),uBoil:v(0),uCv:v(0),uSky:v(V4()),uMo:v(V4()),tN:v(null),uNL:v(.2)};
+const v=x=>({value:x});const U=this.U={T:v(0),uWind:v(1),uL:v(V(-.5,.8,.5)),eye:v(V()),uKey:v(1),uAmb:v(.05),uRim:v(0),uFog:v(0),uFs:v(10),uFogL:v(0),uShOn:v(1),uSM:v(new T.Matrix4),tS:v(this.S.texture),uLp:v([V4(),V4(),V4(),V4()]),uLn:v(0),uDk:v(V4()),R:v(new T.Vector2(W,H)),uCol:v(1),uPx:v(10),uBoil:v(0),uCv:v(0),uSky:v(V4()),uMo:v(V4()),tN:v(null),uNL:v(.2),uEv:v(new Array(48).fill(0))};
 const mk=(a,b,o={})=>new T.ShaderMaterial({glslVersion:T.GLSL3,uniforms:U,vertexShader:a,fragmentShader:b,side:T.DoubleSide,...o});this.mat=mk(VS,FS);this.nmat=mk(NVS,NFS);this.dmat=mk(VS,'out vec4 O;void main(){O=vec4(gl_FragCoord.z);}');
 this.lc=new T.OrthographicCamera(-1,1,1,-1,.1,100);
 this.tc=document.createElement('canvas');this.tc.width=W;this.tc.height=H;this.g=this.tc.getContext('2d',{willReadFrequently:false});this.tt=new T.CanvasTexture(this.tc);this.tt.minFilter=T.LinearFilter;this.tt.generateMipmaps=false;

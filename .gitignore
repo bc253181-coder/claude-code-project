@@ -23,3 +23,5 @@ pass-predictor/feat.csv
 pass-predictor/ref.json
 pass-predictor/t.html
 pass-predictor/counts.json
+film/*.npz
+film/*.npy

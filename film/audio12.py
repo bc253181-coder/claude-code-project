@@ -1,7 +1,7 @@
-# 《你们的生命不会呐喊吗？》配乐：刀刻声、鼓、伽倻琴式拨弦、奚琴式弓弦、女声哼唱（全部合成，没有采样）
+# 《你们的生命不会呐喊吗？》配乐：刀刻声、鼓、伽倻琴式拨弦、奚琴式弓弦、女声哼唱（全部合成）；三句人声来自 2018 年集会现场原声
 import numpy as np,wave,json,subprocess
-sr=48000;TL=[('open',10.6),('path',11.2),('court',9.4),('tally',7.2),('ex1',8.0),('ex2',7.6),('note',7.6),('table',9.6),('corr',6.6),('apt',15.0),('ret',14.6),('wave',9.2),('ask',20.6),('end',9.0)]
-S={};q=0
+sr=48000;TL=[('open',10.6),('path',11.2),('court',9.4),('tally',7.2),('ex1',8.0),('ex2',7.6),('note',7.6),('rally',7),('hair',10),('table',9.6),('corr',6.6),('apt',15.0),('ret',14.6),('wave',9.2+92/24),('ask',20.6),('end',9.0)]
+B4=60/132;B4*=2;S={};q=0
 for n,d in TL:S[n]=q;q+=d
 D=q;N=int(sr*D);rng=np.random.default_rng(12);dry=np.zeros((2,N));wet=np.zeros((2,N))
 hz=lambda m:440*2**((m-69)/12);X=lambda d:np.arange(int(d*sr))/sr
@@ -80,6 +80,13 @@ for i in range(30,430,3):add(b-.4+(i/430)**.72*5.2,pluck(PT[int(hs(i,3)*10)],1.5
 choir(b+.3,(50,57),4.2,.085);choir(b+3.4,(46,58,62),4.6,.085);drone(b,(38,50),4,.05,1.5,1.5,4);drone(b+3.6,(34,46),4.4,.05,1.,1.5,4);add(b+3.9,drum(58),.35,0,.6)
 n=S['note'];choir(n+.2,(43,55,62,65),4.0,.085);choir(n+3.6,(45,57,61,64),4.4,.080,r=2.2);drone(n,(43,),3.8,.055,.8,1.);drone(n+3.6,(45,),4.2,.055,.8,1.5)
 for t,m in((.4,74),(1.1,72),(1.8,70),(2.6,69),(3.9,67),(4.6,69),(5.6,64)):add(n+t,pluck(m,3.4),.26,.15,.9)
+# 2018 年光化门：只有鼓和低音，把地方让给她的声音
+g0=S['rally'];wind(g0-.2,7.4,.05,200,1200);drone(g0,(38,45),7.,.055,1.2,.6,5)
+for i in range(4):add(g0+.35+i*B4,drum(58,1.5),.26+.05*i,0,.55)
+add(g0+6.9,boom(5),.50);add(g0+6.9,drum(56),.45,0,.6)
+h0=S['hair'];drone(h0,(38,),9.4,.05,.6,1.6,5);bow([(h0+3.35,57,.5),(h0+8.35,62,.6),(h0+8.85,57,.7)],.075,-.15,.9)
+for t,m in((3.5,69),(8.3,50)):add(h0+t,pluck(m,3.5),.18,.2,.95)
+choir(h0+4.1,(50,57),4.6,.040,3,1.6,1.4)
 # 手机
 T=S['table'];BZ=[.9,2.1,3.3,4.5,5.4,6.1,6.7,7.2,7.65,8.05]
 for i,t in enumerate(BZ):
@@ -107,12 +114,14 @@ for t,d,m in CH:choir(r+t,m[1:],d+1,.082,4,.25,1.2,op=.55);drone(r+t,m[:2],d+.6,
 for i in range(13):add(r+8.0+i*.4545,drum(64,1.1),.42 if i%4==0 else .20,.2*(-1)**i,.5)
 for i in range(40):add(r+8.2+i*.155,pluck([74,78,81,86,69,66][i%6],1.4),.07,.8*np.sin(i*1.9),.8)
 # 声波
-v=S['wave'];CH=[(0,2.4,(35,47,54,62,66,71)),(2.2,2.5,(43,55,59,62,67,74)),(4.5,4.5,(45,57,61,64,69,76))]
-for t,d,m in CH:choir(v+t,m[1:],d+.5,.085+.012*t/2,4,.25,.35 if t>4 else .9,op=.35+.12*t);drone(v+t,m[:2],d+.2,.10,.2,.25,6)
-for i in range(19):
-    if .4545*i<8.6:add(v+i*.4545,drum(64,1.),(.40 if i%4==0 else .22)*(1+.02*i),.2*(-1)**i,.5)
-for i in range(170):add(v+1.2+i*.044,pluck([69,74,76,81,85,88][int(hs(i,2)*6)],.7),.020+.028*i/170,hs(i,3)*1.6-.8,.6)
-cutT=v+8.98
+v=S['wave'];drone(v,(35,47),6.0,.05,.3,.5,5);add(v+1.42,drum(58),.30,0,.6);W0=v+5.86
+CH=[(0,2.4,(35,47,54,62,66,71)),(2.2,2.4,(43,55,59,62,67,74)),(4.4,2.6,(45,57,61,64,69,76))]
+for t,d,m in CH:choir(W0+t,m[1:],d+.5,.092+.012*t/2,4,.22,.35 if t>4 else .9,op=.35+.12*t);drone(W0+t,m[:2],d+.2,.10,.15,.25,6)
+add(W0,boom(5),.55)
+for i in range(16):
+    if .4545*i<6.7:add(W0+i*.4545,drum(64,1.),(.40 if i%4==0 else .22)*(1+.03*i),.2*(-1)**i,.5)
+for i in range(130):add(W0+.6+i*.046,pluck([69,74,76,81,85,88][int(hs(i,2)*6)],.7),.020+.028*i/130,hs(i,3)*1.6-.8,.6)
+cutT=v+12.81
 # 静默之后
 z=S['ask'];add(z+.9,pluck(50,5),.20,0,.9);add(z+3.6,pluck(45,5),.20,0,.9);add(z+6.9,boom(6),.70);add(z+6.9,bell(38,9),.20,0,.9)
 add(z+8.4,pluck(69,4),.44,.1,.9);add(z+8.4,bell(69,5),.07,.1,1.)
@@ -131,5 +140,17 @@ for ch in range(2):
 rv=np.array(L);tt=np.arange(N)/sr
 # 声波被一刀切断：干声与混响一起停
 gate=1-np.clip((tt-cutT)/.03,0,1)+np.clip((tt-(S['ask']+.55))/.3,0,1);gate=np.clip(gate,0,1)
-m=(dry+rv)*gate;m=np.tanh(m*1.05)/1.05;m*=np.clip((D-tt)/1.8,0,1);m=m/np.abs(m).max()*.9
+m=(dry+rv);m=np.tanh(m*1.05)/1.05;m*=.9/np.abs(m).max()
+# 现场原声：加一点广场扩音的回声；配乐在她说话时让开
+VZ=np.load('voice12.npz');vd=np.zeros((2,N));vw=np.zeros((2,N));duck=np.zeros(N)
+for k,t0,g,ec,w in(('L1',S['rally']+3.9,1.0,.18,.30),('L5',S['hair']+.6,.98,.10,.24),('L3',v+1.5,1.17,.07,.20)):
+    z0=VZ[k];lp=flt(z0,250,2300)
+    def put(B,ch,t,s1,g1):
+        i=int(t*sr);B[ch,i:i+len(s1)]+=s1[:N-i]*g1
+    for ch,dl in((0,.19),(1,.263)):put(vd,ch,t0,z0,g);put(vd,ch,t0+dl,lp,g*ec);put(vd,ch,t0+dl*2.1,lp,g*ec*.45);put(vw,ch,t0,z0,g*w)
+    tl=len(z0)/sr;duck=np.maximum(duck,np.clip((tt-t0+.35)/.35,0,1)*np.clip((t0+tl+.45-tt)/.5,0,1))
+for ch in range(2):
+    h=rng.normal(size=len(ir))*np.exp(-ir*2.6)*np.clip(ir/.02,0,1);h=flt(h,300,3800);h/=np.sqrt((h**2).sum());n2=1<<int(np.ceil(np.log2(N+len(h))));vd[ch]+=np.fft.irfft(np.fft.rfft(vw[ch],n2)*np.fft.rfft(h,n2),n2)[:N]*.6
+VG=.66;np.save('stem_m.npy',(m*(1-.38*duck)).astype('f4'));np.save('stem_v.npy',(vd*VG).astype('f4'))
+m=(m*(1-.38*duck)+vd*VG)*gate;m*=np.clip((D-tt)/1.8,0,1);m=np.where(abs(m)>.9,np.sign(m)*(.9+.1*np.tanh((abs(m)-.9)/.1)),m)
 wv=wave.open('score12.wav','wb');wv.setnchannels(2);wv.setsampwidth(2);wv.setframerate(sr);wv.writeframes((m.T*32767).astype('<i2').tobytes());wv.close();print('ok',D)
