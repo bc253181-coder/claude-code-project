@@ -19,7 +19,7 @@
 | 烟雨江南 | `engine9.js`、`ink9.js`、`assets9.js` | `audio9.py` | `full9.sh` |
 | 座次 | `engine10.js`、`data10.py`、`data10.json` | `audio10.py` | `full10.sh` |
 | 来源不明 | `engine11.js`、`xr11.js`、`mod11.js` | `audio11.py` | `full11.sh`，中英双语 `full11en.sh` |
-| 你们的生命不会呐喊吗？ | `engine12.js`、`wood12.js` | `voice12.py`（人声，需自备录音）、`audio12.py` | `full12.sh` |
+| 你们的生命不会呐喊吗？ | `engine12.js`、`wood12.js` | `voice12.py`（人声，需自备录音）、`audio12.py` | `full12.sh`（配乐版）、`full12v.sh`（纯原声版） |
 
 短片的源文件都在 `film/`，发布文案在 `docs/`。成片和逐帧图片是渲染产物，不在仓库里。
 

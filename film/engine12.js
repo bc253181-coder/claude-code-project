@@ -204,7 +204,7 @@ if(s.n=='ask'&&t>6.9){const q=st(0,1,(t-13.3)/.5);line('你们的生命不会呐
 const L=(a,b,z,e)=>{const Q=st(0,1,(t-b+.4)/.4);line(z,960,176,F.zh(66),{k:st(0,1,(t-a)/.8),q:Q,lw:26});line(e,960,240,F.en(34),{k:st(0,1,(t-a-.3)/.9),q:Q,lw:18})};if(t>13.9)L(13.9,17.0,'有 137 扇窗，再也不会亮。','137 windows will never light again.');if(t>17.2)L(17.2,99,'其余的，还来得及。','For the rest of us, there is still time.')}
 if(s.n=='end'){const k=(a,d=.7)=>st(0,1,(t-a)/d);line('不是你的错。',960,346,F.zh(92),{k:k(.4,.9)});line('It was not your fault.',960,410,F.en(38),{k:k(.8,.9)});
 const R3=[['中国','China','12338','妇女维权热线','110'],['马来西亚','Malaysia','15999','Talian Kasih','999'],['韩国','South Korea','1366','女性紧急热线','112']];R3.forEach((r,i)=>{const x=430+i*530,a=1.6+i*.35;line(r[0]+' '+r[1],x,560,F.z6(32),{k:k(a)});line(r[2],x,660,F.zh(96),{k:k(a+.1)});line(r[3],x,712,F.zh(27),{k:k(a+.2)});line('报警 Police '+r[4],x,758,F.zh(27),{k:k(a+.3)})});
-line('数据：韩国女性热线 2026（据媒体报道统计）· 世界卫生组织 2025　史实：日刊 ILDA、纽西斯、CBS、京乡新闻',960,924,F.zh(24),{k:k(3.0,1)});line('现场原声：2018 年 8 月 4 日首尔光化门集会发言，主办方 불편한 용기',960,962,'900 24px SF,KR',{k:k(3.15,1)});line('画面与配乐由代码生成，与 AI（Claude）合作完成。人物、标语与纸条为艺术再现。',960,1000,F.zh(24),{k:k(3.3,1)})}
+line('数据：韩国女性热线 2026（据媒体报道统计）· 世界卫生组织 2025　史实：日刊 ILDA、纽西斯、CBS、京乡新闻',960,924,F.zh(24),{k:k(3.0,1)});line('现场原声：2018 年 8 月 4 日首尔光化门集会发言，主办方 불편한 용기',960,962,'900 24px SF,KR',{k:k(3.15,1)});line((location.hash.includes('score')?'画面与配乐':'画面')+'由代码生成，与 AI（Claude）合作完成。人物、标语与纸条为艺术再现。',960,1000,F.zh(24),{k:k(3.3,1)})}
 for(const[n,a,b,zh,en,o]of CAP)if(n==s.n&&b)cap(t,a,b,zh,en,o)}
 // ---------- 出帧 ----------
 const look=(p,q,f)=>{cam.position.set(...p);cam.up.set(0,1,0);cam.lookAt(...q);cam.fov=f;cam.near=.05;cam.far=1400;cam.updateProjectionMatrix();cam.updateMatrixWorld()};
