@@ -10,9 +10,10 @@
 | `compare.py` | 只用旧届数据比较候选特征，选定修复方案 |
 | `train.py` | 训练第一版和修复版，在 2014 年 10 月届上计分，写出 `model.json` |
 | `sleep_test.py` | 在 CMU 数据上检验睡眠时长能否改善预测 |
-| `translate_en.py` | 由中文模板 `page.tpl.html` 生成英文模板 `page.en.tpl.html` |
+| `page.tpl.html`、`page.en.tpl.html` | 中文和英文页面模板，各自维护 |
 | `make_page.py` | 把 `model.json` 填进两个模板，生成 `index.html` 和 `index.en.html` |
 | `ref.py`、`check.js` | 核对浏览器和 Python 的预测是否一致 |
+| `verify_en.js` | 核对英文页的样本数、概率与把握、手机顺序、图表零起点和页脚 |
 
 ## 重新计算
 
@@ -22,12 +23,16 @@
 - `raw/cmu-sleep.csv`：<https://github.com/cmustatistics/data-repository>
 
 ```bash
-python3 build.py raw/oulad.zip && python3 compare.py && python3 train.py && python3 sleep_test.py && python3 translate_en.py && python3 make_page.py
+python3 build.py raw/oulad.zip && python3 compare.py && python3 train.py && python3 sleep_test.py && python3 make_page.py
 ```
+
+## 样本数
+
+32,593 条选课记录，减去开课后才注册的 234 条和三分之一前退课的 6,848 条，剩 25,511 条合格。其中 1,097 条旧届记录属于同时出现在考试届的 1,049 名学生，为避免泄漏而剔除，剩 24,414 条：训练 15,995 条，考试 8,419 条（8,129 名学生）。
 
 ## 结果
 
-考试届 8,419 人，没有参与训练：
+考试届 8,419 条记录，没有参与训练：
 
 | | 准确率 | AUC |
 |---|---|---|

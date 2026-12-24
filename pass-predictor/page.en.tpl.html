@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fail forecast</title>
-<meta name="claude:search" content="An interactive tool that predicts whether a student will fail a course. Enter 6 things such as assignments handed in, average score and study days, and the model gives a prediction, how sure it is, and an exam-hall seating chart of the 100 most similar real students. It also shows a real case the first model got wrong, accuracy before and after the fix, inputs, data sources and limits. Yellow and black, styled like a product. English version.">
+<meta name="claude:search" content="An interactive tool that predicts whether a student will fail a course. Enter 6 things such as assignments handed in, average score and study days, and the model gives a probability of failing, a separate confidence level, and an exam-hall seating chart of the 100 most similar real course records. It also shows a real case the first model got wrong, accuracy before and after the fix, inputs, data sources and limits. Yellow and black, styled like a product. English version.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&display=swap">
 <style>
@@ -16,7 +16,7 @@ b,strong{font-weight:700}.n{font-family:Archivo,"Arial Narrow",Arial,sans-serif;
 .lead{max-width:38em;margin-top:14px}.mute{color:var(--mute)}.sm{font-size:14px;line-height:1.55}
 a{color:inherit;text-underline-offset:3px}
 header{display:flex;gap:8px 28px;flex-wrap:wrap;align-items:center;margin-bottom:clamp(20px,3vw,36px)}header strong{font-weight:900;font-size:20px;margin-right:auto}header nav{display:flex;gap:20px;font-size:15px;flex-wrap:wrap}header a{padding:10px 0}
-.tool{display:grid;gap:clamp(20px,3vw,44px);margin-top:clamp(20px,3vw,34px);grid-template-columns:minmax(0,1fr);grid-template-areas:"v" "f" "s"}
+.tool{display:grid;gap:clamp(20px,3vw,44px);margin-top:clamp(20px,3vw,34px);grid-template-columns:minmax(0,1fr);grid-template-areas:"f" "v" "s"}
 #verdict{grid-area:v}form{grid-area:f}#hall{grid-area:s}
 @media(min-width:860px){.tool{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"f v" "f s";grid-template-rows:auto 1fr}}
 @media(min-width:860px) and (min-height:820px){form{position:sticky;top:20px}}
@@ -25,14 +25,14 @@ form{background:var(--panel);color:var(--ink);border-radius:18px;padding:clamp(1
 button{font:inherit;color:inherit;background:none;border:1.5px solid var(--line);border-radius:999px;min-height:44px;padding:6px 16px;cursor:pointer}button:hover{border-color:var(--ink)}button:active{transform:translateY(1px)}
 :focus-visible{outline:3px solid var(--bad);outline-offset:2px}
 .f{padding:14px 0;border-top:1px solid var(--line)}.f:first-of-type{border:0}.f>div{display:flex;justify-content:space-between;align-items:center;gap:12px}.f label,.f .l{font-weight:700}.f small{display:block;color:var(--mute);font-size:13px;font-weight:400;line-height:1.45}
-.f output{font-size:26px;white-space:nowrap}
+.f output{flex:none;font-size:26px;white-space:nowrap}
 .step{flex:none;display:flex;align-items:center;gap:6px}.step output{width:1.6em;text-align:center}.step button{width:44px;padding:0;font-size:22px;line-height:1}button:disabled{opacity:.35;cursor:default}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer;display:block}
 input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--ink) var(--p,50%),var(--track) 0)}
 input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--ink) var(--p,50%),var(--track) 0)}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:#ffcf1f;border:3px solid var(--dark);box-shadow:0 0 0 1px var(--panel)}
 input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#ffcf1f;border:3px solid var(--dark)}
-input:disabled{opacity:.35}
+input:disabled{opacity:.35;cursor:default}input:disabled::-webkit-slider-thumb{visibility:hidden}input:disabled::-moz-range-thumb{visibility:hidden}
 .seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 #say{font-weight:850;font-stretch:78%;letter-spacing:-.01em;font-size:clamp(34px,5.2vw,60px);line-height:1.05}
 .conf{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:12px}.conf .n{font-size:clamp(40px,5vw,56px)}
@@ -55,35 +55,39 @@ table{width:100%;border-collapse:collapse;margin-top:22px;font-size:15px}th,td{t
 .lim{display:grid;gap:22px clamp(28px,4vw,56px);margin-top:24px}@media(min-width:700px){.lim{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #tip{position:fixed;z-index:9;pointer-events:none;background:var(--dark);color:#fff8dc;border:1.5px solid #fff8dc55;border-radius:10px;padding:9px 13px;font-size:14px;line-height:1.5;max-width:250px;display:none}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-weight:400}}
+.count{max-width:38em}.count td{padding:9px 12px 9px 0}.count td:first-child{font-weight:400}.count td:last-child{text-align:right;padding-right:0;white-space:nowrap;font-size:18px}.count .sumr td{font-weight:700;border-top:2px solid var(--ink)}
+.ax{margin-top:4px}.ax div{display:flex;justify-content:space-between;font-size:13px;line-height:1.3}.ax i{font-style:normal}.ax .n{height:0}
+footer.band{border-top:1px solid var(--line);padding-block:clamp(28px,4vw,48px)}footer .cols{margin-top:0}footer h3{font-size:16px;margin-bottom:6px}
 </style></head><body>
 
 <section class="band sun" id="top"><div class="in">
 <header><strong>Fail forecast</strong><nav><a href="#wrong">Its mistake</a><a href="#score">Before and after</a><a href="#data">Data and limits</a></nav></header>
 <h1>Will you fail this course?</h1>
-<p class="lead">Fill in 6 things as they stand <b>one third of the way through</b> the course. The model learned from <span data-v="ntrain"></span> real course records. It gives you a prediction and tells you how sure it is.</p>
+<p class="lead">Fill in 6 things as they stand <b>one third of the way through</b> the course. The model learned from <span data-v="ntrain"></span> real course records. It gives you a probability of failing and, separately, how much to trust that prediction.</p>
 <div class="tool">
 <form id="form" onsubmit="return false" aria-label="Your situation">
 <p class="sm mute" style="margin-bottom:8px">Adjust the inputs below, or start from an example</p><div class="chips" id="presets"></div>
 <div class="f"><div><span class="l" id="l-due">Graded assignments due<small>Only ones that count toward the final mark</small></span><span class="step"><button type="button" data-k="due" data-d="-1" aria-label="Fewer assignments due">−</button><output class="n" id="o-due"></output><button type="button" data-k="due" data-d="1" aria-label="More assignments due">+</button></span></div></div>
 <div class="f"><div><span class="l">You handed in<small>Late still counts</small></span><span class="step"><button type="button" data-k="sub" data-d="-1" aria-label="Fewer handed in">−</button><output class="n" id="o-sub"></output><button type="button" data-k="sub" data-d="1" aria-label="More handed in">+</button></span></div></div>
-<div class="f"><div><label for="avg">Average score on those<small>Assignments worth more count more</small></label><output class="n" id="o-avg" for="avg"></output></div><input type="range" id="avg" min="0" max="100" step="1"></div>
+<div class="f"><div><label for="avg">Average score on those<small id="avgh"></small></label><output class="n" id="o-avg" for="avg"></output></div><input type="range" id="avg" min="0" max="100" step="1"></div>
 <div class="f"><div><label for="dpw">Days a week you study it<small>Slides, assignments and reading all count</small></label><output class="n" id="o-dpw" for="dpw"></output></div><input type="range" id="dpw" min="0" max="7" step="0.5"></div>
 <div class="f"><div><label for="gap">Days since you last studied it</label><output class="n" id="o-gap" for="gap"></output></div><input type="range" id="gap" min="0" max="60" step="1"></div>
 <div class="f"><span class="l">Times you took it before without passing</span><div class="seg" id="prev"></div></div>
 </form>
 <div id="verdict"><div aria-live="polite"><p id="say"></p><div class="conf"><span class="n" id="cf"></span><p id="cft" class="sm" style="max-width:25em"></p></div></div>
 <div class="gauge" id="gauge" role="img"><i></i></div><div class="ends"><span id="g0"></span><span id="g1"></span></div>
+<p id="trust" aria-live="polite" style="margin-top:14px;max-width:38em"></p>
 <div class="why" id="why"></div><p class="sm" id="tryit" style="margin-top:14px;min-height:3em"></p></div>
 <figure id="hall"><h3 id="hallh"></h3><svg id="seats" viewBox="0 0 640 452" role="img"></svg><p class="sm" id="hallp"></p></figure>
 </div></div></section>
 
 <section class="band" id="wrong"><div class="in">
-<h2>The first version was <span data-v="c1"></span> sure this student would pass. They failed.</h2>
+<h2>The first version gave this student a <span data-v="c1"></span> chance of passing. They failed.</h2>
 <div class="case">
-<div class="rec"><h3>One real record</h3><p class="sm">A social sciences course that started in October 2014, anonymized at the source. Of the first-time students who failed, <span data-v="pool"></span> were missed by the first version and caught by the fixed one. This is the one the first version was most sure about.</p>
+<div class="rec"><h3>One real record</h3><p class="sm">A social sciences course that started in October 2014, anonymized at the source. Of the first-attempt records that ended in a fail, <span data-v="pool"></span> were missed by the first version and caught by the fixed one. This is the one the first version gave the lowest chance of failing.</p>
 <dl><div><dt>Assignment 1</dt><dd>100, worth 0%</dd></div><div><dt>Assignment 2</dt><dd>Missing, worth 10%</dd></div><div><dt>Days active</dt><dd>17 of 88</dd></div><div><dt>Last studied</dt><dd>Same day</dd></div><div><dt>Taken before</dt><dd>No, first time</dd></div><div class="end"><dt>Final result</dt><dd>Fail</dd></div></dl>
 <button type="button" id="load">Load this student into the tool</button></div>
-<div><div class="two"><div class="x"><h3>First version</h3><p class="n" data-v="c1"></p><p>Will pass</p></div><div><h3>Fixed version</h3><p class="n" data-v="c2"></p><p>Will fail. Correct.</p></div></div>
+<div><div class="two"><div class="x"><h3>First version</h3><p class="n" data-v="c1"></p><p>chance of passing. Predicted pass.</p></div><div><h3>Fixed version</h3><p class="n" data-v="c2"></p><p>chance of failing. Predicted fail, which was correct.</p></div></div>
 <div class="spots"><div><h3>Blind spot 1: missing work was invisible</h3><p>The first version only looked at the average of what was handed in and the days studied each week. Missing work never lowered that average, so it saw a student with a perfect score.</p></div>
 <div><h3>Blind spot 2: practice counted as a grade</h3><p>That 100 came from an assignment worth nothing toward the final mark, and 57% of the students who handed it in that term got full marks. It says little about how someone is doing, but the first version took it at face value.</p></div>
 <div><h3>The fix</h3><p>Assignments that don’t count are left out of the average, and the rest are weighted by what they are worth. The share handed in is now its own input, and so are days since last study and past attempts.</p></div></div></div></div>
@@ -91,20 +95,15 @@ table{width:100%;border-collapse:collapse;margin-top:22px;font-size:15px}th,td{t
 </div></section>
 
 <section class="band sun" id="score"><div class="in">
-<h2>Both versions, tested on the same <span data-v="ntest"></span> students they had never seen</h2>
-<div class="jump"><span class="n" data-v="a1"></span><span class="n" data-v="a2"></span><p>Prediction accuracy, first version to fixed version. The 95% interval for the gain is <span data-v="ci"></span> percentage points.</p></div>
+<h2>Both versions, tested on the same <span data-v="ntest"></span> records they had never seen</h2>
+<div class="jump"><span class="n" data-v="a1"></span><span class="n" data-v="a2"></span><p>Prediction accuracy at the 50% threshold, borderline records included, first version to fixed version. The 95% interval for the gain is <span data-v="ci"></span> percentage points.</p></div>
 <div class="cols"><div><h3>Which step helped most</h3><div id="ladder"></div></div>
-<div><h3>When it says it’s sure, is it right?</h3><div id="conf"></div><p class="sm mute" style="margin-top:12px">The label is how sure the fixed version said it was. The bar is how often it was right. The two roughly match.</p></div></div>
-<div class="cost"><div><span class="n" data-v="fixed"></span>students went from wrong to right</div><div><span class="n" data-v="broke"></span>students went from right to wrong</div><div><span class="n" data-v="alarm"></span>students wrongly told they would fail, cut by about half</div><div><span class="n" data-v="missed"></span>students who didn’t pass were missed, more than before</div></div>
+<div><h3>Is it right as often as its probabilities suggest?</h3><div id="conf"></div><p class="sm mute" style="margin-top:12px">Grouped by the probability of the outcome the fixed version picked. The bar is how often that pick was right, and the two roughly match. This chart combines both picks. Below 90%, fail picks were right less often than pass picks, so the tool quotes the record for your own range and side. It calls confidence low under 70% right, medium from 70% to 85%, and high from 85%.</p></div></div>
+<div class="cost"><div><span class="n" data-v="fixed"></span>records went from wrong to right</div><div><span class="n" data-v="broke"></span>records went from right to wrong</div><div><span class="n" data-v="alarm"></span>records wrongly predicted to fail, cut by about half</div><div><span class="n" data-v="missed"></span>records that didn’t pass were missed, more than before</div></div>
 <p class="lead">The last number is the price of the fix. The new model is more cautious about saying someone will fail, so it misses more of them. If it says you’ll pass, that doesn’t mean you can relax.</p>
 </div></section>
 
-<section class="band"><div class="in cols" style="margin-top:0;align-items:start">
-<div><h2>Does adding sleep make it more accurate? Barely.</h2><p class="lead">Students who slept longer did get slightly better grades. But once a model knows someone’s earlier GPA, adding sleep only moves its score from 0.845 to 0.849.</p><p class="lead">That doesn’t mean sleep is unimportant. It just doesn’t help this prediction, so the tool doesn’t ask about it.</p></div>
-<div id="sleep"><h3>Guessing whose term GPA will be below 3.0</h3><div id="sleepb"></div><p class="sm mute" style="margin-top:12px">The score is AUC: 0.5 is blind guessing, 1 is perfect. Cross-validated on 634 first-year students in the US, with sleep measured by Fitbit and grades from the registrar. They are not the same people as in the main model, so the two datasets can’t be combined.</p></div>
-</div></section>
-
-<section class="band" id="data" style="padding-top:0"><div class="in">
+<section class="band" id="data"><div class="in">
 <h2>What it looks at, and what it doesn’t</h2>
 <table class="stack"><thead><tr><th>Input</th><th>How it’s worked out</th><th>Effect</th></tr></thead><tbody id="feat"></tbody></table>
 <p class="lead">The data also covers gender, age, region, a deprivation index, disability and prior education. These were <b>left out on purpose</b>: you can’t change them now, and they shouldn’t count against you. The number of late submissions was tried too. It barely helped, so it was dropped.</p>
@@ -113,16 +112,22 @@ table{width:100%;border-collapse:collapse;margin-top:22px;font-size:15px}th,td{t
 <section class="band" style="padding-top:0"><div class="in cols" style="margin-top:0">
 <div><h2>Where the data comes from</h2>
 <p class="lead"><a href="https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset">OULAD</a> is a public set of study records from the Open University in the UK: 2013 to 2014, 7 courses, 32,593 enrolment records, licensed under CC BY 4.0. Citation: Kuzilek et al., <a href="https://doi.org/10.1038/sdata.2017.171">Scientific Data, 2017</a>.</p>
-<p class="lead">Only the <span data-v="elig"></span> records of students who had enrolled by the start and were still on the course at the one-third mark were kept. The model was trained on <span data-v="ntrain"></span> records from the three earlier intakes and tested on <span data-v="ntest"></span> from the October 2014 intake. Students who appeared in both were removed from training.</p>
+<p class="lead">One record is one student taking one course once. This is how the records add up:</p>
+<table class="count"><tbody id="count"></tbody></table>
+<p class="lead">The <span data-v="overlap"></span> removed records belong to <span data-v="ovs"></span> students who took a course in an earlier intake and appear again in the October 2014 test intake. Keeping them would let the model train on people it is later tested on, so their earlier records were dropped. The test records cover <span data-v="tests"></span> different students, because some took more than one course.</p>
 <p class="lead">“Not passing” covers failing the course and withdrawing later on. In the test group, <span data-v="failrate"></span> did not pass.</p>
-<p class="lead">The model is a logistic regression that runs in your browser, and nothing you enter is uploaded. The sleep data comes from the <a href="https://github.com/cmustatistics/data-repository">CMU data repository</a>. The original study is Creswell et al., <a href="https://doi.org/10.1073/pnas.2209123120">PNAS, 2023</a>.</p></div>
+<p class="lead">The model is a logistic regression that runs in your browser, and nothing you enter is uploaded.</p></div>
 <div><h2>Where not to trust it</h2><div class="lim" style="grid-template-columns:1fr">
 <div><h3>You may not be like them</h3><p>The data is more than ten years old and comes from a UK distance-learning university. At your school, accuracy will probably be lower.</p></div>
-<div><h3>It can still be confidently wrong</h3><p>One student handed in all 3 assignments, averaged 99 and studied 4 days a week. The fixed version was <span data-v="still"></span> sure they would pass, and they still failed. The reason isn’t in this data.</p></div>
+<div><h3>It can still be confidently wrong</h3><p>One student handed in all 3 assignments, averaged 99 and studied 4 days a week. The fixed version gave them a <span data-v="still"></span> chance of passing, and they still failed. The reason isn’t in this data.</p></div>
 <div><h3>This is correlation, not cause</h3><p>Handing in missing work makes the prediction look better, but what really helps is learning the material.</p></div>
 <div><h3>The test result may be slightly optimistic</h3><p>The “practice counted as a grade” problem was only spotted after seeing odd results in the test group. The fix itself was chosen using earlier intakes only, but by then the test group had already been looked at.</p></div>
 <div><h3>Don’t use it to judge others</h3><p>About 1 in 4 predictions is wrong. It works as a nudge for yourself, not as a way to decide who gets a warning or gets turned down.</p></div></div></div>
 </div></section>
+<footer class="band"><div class="in cols sm">
+<div><h3>Tools</h3><p>Python, pandas, NumPy and scikit-learn for the features and the logistic regression. Plain HTML, CSS and JavaScript for this page, with no chart library. Playwright for browser checks. Archivo typeface from Google Fonts. Built with Claude, an AI assistant from Anthropic.</p></div>
+<div><h3>Data source</h3><p>Kuzilek, J., Hlosta, M. and Zdrahal, Z. Open University Learning Analytics dataset. Scientific Data 4, 170171 (2017). <a href="https://doi.org/10.1038/sdata.2017.171">doi.org/10.1038/sdata.2017.171</a>. Downloaded from the <a href="https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset">UCI Machine Learning Repository</a> in December 2026. Used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Changes made: inputs were calculated for the first third of each course, IDs and demographic fields were removed, and the test records shown here were rounded and shuffled.</p></div>
+</div></footer>
 <div id="tip" role="status"></div>
 
 <script>{
@@ -131,20 +136,21 @@ const $=i=>document.getElementById(i),pc=(v,d=0)=>(v*100).toFixed(d)+'%',nf=v=>v
 const sig=z=>1/(1+Math.exp(-z)),p1=(dpw,avg)=>sig(M.v1.b+M.v1.w[0]*dpw+M.v1.w[1]*avg);
 const vec=s=>[s.dpw,s.sub?s.avg:V.fill,s.sub/s.due,s.gap,Math.min(s.prev,3)],p2=s=>sig(vec(s).reduce((a,x,i)=>a+x*V.w[i],V.b));
 const C=M.case;
-const T={ntrain:nf(M.n.train),ntest:nf(M.n.test),elig:nf(M.n.elig),c1:pc(1-C.p1),c2:pc(C.p2),a1:pc(M.s1.acc,1),a2:pc(M.s2.acc,1),ci:M.diff_ci.map(v=>(v*100).toFixed(1)).join(' to '),fixed:nf(M.fixed),broke:nf(M.broke),alarm:nf(M.alarm1)+' → '+nf(M.alarm),missed:nf(M.missed1)+' → '+nf(M.missed),failrate:pc(1-M.base),still:pc(1-M.still.p2),pool:M.case_pool};
+const T={ntrain:nf(M.n.train),ntest:nf(M.n.test),elig:nf(M.n.elig),c1:pc(1-C.p1),c2:pc(C.p2),a1:pc(M.s1.acc,1),a2:pc(M.s2.acc,1),ci:M.diff_ci.map(v=>(v*100).toFixed(1)).join(' to '),fixed:nf(M.fixed),broke:nf(M.broke),alarm:nf(M.alarm1)+' → '+nf(M.alarm),missed:nf(M.missed1)+' → '+nf(M.missed),failrate:pc(1-M.base),still:pc(1-M.still.p2),overlap:nf(M.counts.overlap),ovs:nf(M.counts.overlap_students),tests:nf(M.counts.test_students),pool:M.case_pool};
 for(const e of document.querySelectorAll('[data-v]'))e.textContent=T[e.dataset.v];
 const bar=(l,v,t,o)=>`<div class="bar"><span>${l}</span><u><i class="${o?'o':''}" style="width:${v*100}%"></i></u><span class="n">${t}</span></div>`;
-$('ladder').innerHTML=[['No model, guess that everyone passes',M.base,1],['First version: average score, days a week',M.ladder[0][1],1],['Weight scores by what they’re worth',M.ladder[1][1]],['Add missing assignments',M.ladder[2][1]],['Add days since last study and past attempts',M.ladder[3][1]]].map(r=>bar(r[0],r[1],pc(r[1],1),r[2])).join('');
-$('conf').innerHTML=M.conf.map(([a,b,n,v])=>bar(`${a*100|0}% to ${Math.min(100,Math.round(b*100))}% sure, ${nf(n)} students`,v,pc(v))).join('');
-$('sleepb').innerHTML=[['Sleep time only',.588,1],['Earlier GPA only',.845],['Earlier GPA plus sleep time',.849]].map(r=>bar(r[0],r[1],r[1].toFixed(3),r[2])).join('');
-$('blind').innerHTML=[3,2,1].map(k=>{const a=p1(2,90),b=p2({due:3,sub:k,avg:90,dpw:2,gap:3,prev:0});return`<div><div class="hw">${[0,1,2].map(i=>i<k?'<i>90</i>':'<i class="no">Missing</i>').join('')}</div>${bar('First version',a,pc(a),1)}${bar('Fixed version',b,pc(b))}</div>`}).join('');
+const ax='<div class="bar ax"><div class="mute"><i>0%</i><i>50%</i><i>100%</i></div><span class="n"></span></div>';
+$('ladder').innerHTML=[['No model, guess that everyone passes',M.base,1],['First version: average score, days a week',M.ladder[0][1],1],['Weight scores by what they’re worth',M.ladder[1][1]],['Add missing assignments',M.ladder[2][1]],['Add days since last study and past attempts',M.ladder[3][1]]].map(r=>bar(r[0],r[1],pc(r[1],1),r[2])).join('')+ax;
+$('conf').innerHTML=M.conf.map(([a,b,n,v])=>bar(`${a*100|0}% to ${Math.min(100,Math.round(b*100))}%, ${nf(n)} records`,v,pc(v))).join('')+ax;
+$('blind').innerHTML=[3,2,1].map(k=>{const a=p1(2,90),b=p2({due:3,sub:k,avg:90,dpw:2,gap:3,prev:0});return`<div><div class="hw">${[0,1,2].map(i=>i<k?'<i>90</i>':'<i class="no">Missing</i>').join('')}</div>${bar('First version',a,pc(a),1)}${bar('Fixed version',b,pc(b))}${ax}</div>`}).join('');
 const F=[['Work handed in','Graded assignments handed in ÷ graded assignments due','The biggest effect. Handing in everything is the strongest good sign'],['Average score','Graded work handed in, weighted by what it is worth, out of 100. A few courses had no graded work by this point, so all assignments are averaged','Higher scores make passing more likely'],['Days since last study','Days since the course was last opened','The longer the gap, the higher the risk'],['Past attempts','Times the same course was taken before without passing, counted up to 3','People who didn’t pass before are more likely not to pass again'],['Days a week','Average days a week the course was opened','Helps a little, but adds little once assignments are known']];
+{const N=M.counts,row=(t,v,c)=>`<tr${c?' class="sumr"':''}><td>${t}</td><td class="n">${v}</td></tr>`,m=v=>'− '+nf(v);$('count').innerHTML=row('Enrolment records in OULAD',nf(N.raw))+row('Enrolled after the course started',m(N.raw-N.on_time))+row('Left before the one-third mark',m(N.on_time-N.eligible))+row('Eligible records',nf(N.eligible),1)+row('Earlier records of students who are also in the test intake',m(N.overlap))+row('Records used',nf(N.train+N.test),1)+row('Training: three earlier intakes',nf(N.train))+row('Testing: October 2014 intake',nf(N.test))}
 $('feat').innerHTML=F.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${['Input','Method','Effect'][i]}">${c}</td>`).join('')}</tr>`).join('');
 const raw=Uint8Array.from(atob(M.peers),c=>c.charCodeAt(0)),P=[];for(let i=0;i<raw.length;i+=5)P.push({due:raw[i]>>3,sub:raw[i]&7,avg:raw[i+1],dpw:raw[i+2]/36,gap:raw[i+3],prev:raw[i+4]>>1,fail:raw[i+4]&1});
 const PX=P.map(p=>vec(p)),K=V.w.map((w,i)=>(.35+Math.abs(w*V.sd[i]))/V.sd[i]);
 const near=s=>{const q=vec(s),d=PX.map((v,i)=>{let t=0;for(let j=0;j<5;j++)t+=Math.abs(v[j]-q[j])*K[j];return[t,i]}).sort((a,b)=>a[0]-b[0]).slice(0,100);return{far:d[99][0],l:d.map(x=>P[x[1]])}};
 const PRE=[['On track',{due:3,sub:3,avg:82,dpw:4,gap:1,prev:0}],['Missed one',{due:3,sub:2,avg:74,dpw:2,gap:5,prev:0}],['Three weeks away',{due:3,sub:2,avg:65,dpw:1,gap:21,prev:0}]];
-const CASE={due:C.cdue,sub:C.csub,avg:100,dpw:Math.round(C.dpw*2)/2,gap:0,prev:0};
+const CASE={due:C.cdue,sub:C.csub,avg:Math.round(V.fill),dpw:Math.round(C.dpw*2)/2,gap:0,prev:0};
 let S={...PRE[1][1]},seats=[];
 $('presets').innerHTML=PRE.map((p,i)=>`<button type="button" data-p="${i}">${p[0]}</button>`).join('');
 $('prev').innerHTML=['0','1','2','3+'].map((t,i)=>`<button type="button" data-n="${i}" aria-label="${t} times">${t}</button>`).join('');
@@ -153,28 +159,30 @@ const seat=(p,i)=>{const x=(i%10)*64+4,y=(i/10|0)*42+34;return`<g data-i="${i}" 
 const draw=()=>{
  S.sub=Math.min(S.sub,S.due);const p=p2(S),c=Math.max(p,1-p),bad=p>=.5;
  $('o-due').textContent=S.due;$('o-sub').textContent=S.sub;$('o-avg').textContent=S.sub?S.avg:'None';$('o-dpw').textContent=S.dpw+(S.dpw==1?' day':' days');$('o-gap').textContent=S.gap?S.gap+(S.gap==1?' day':' days'):'Today';
- for(const k of['avg','dpw','gap']){const e=$(k);e.value=S[k];e.style.setProperty('--p',(S[k]-e.min)/(e.max-e.min)*100+'%')}$('avg').disabled=!S.sub;
+ for(const k of['avg','dpw','gap']){const e=$(k);e.value=S[k];e.style.setProperty('--p',(S[k]-e.min)/(e.max-e.min)*100+'%')}{const e=$('avg'),on=S.sub>0;e.disabled=!on;if(!on){e.value=0;e.style.setProperty('--p','0%')}e.setAttribute('aria-valuetext',on?S.avg:'None');$('avgh').textContent=on?'Assignments worth more count more':'No graded work handed in, so there is no average'}
  for(const b of document.querySelectorAll('.step button'))b.disabled=b.dataset.k=='due'?(b.dataset.d<0?S.due<=1:S.due>=5):(b.dataset.d<0?S.sub<=0:S.sub>=S.due);
  for(const b of $('prev').children)b.setAttribute('aria-pressed',b.dataset.n==S.prev);
- $('say').textContent=c<.6?(bad?'Toss-up, leaning fail':'Toss-up, leaning pass'):c<.8?(bad?'Likely to fail':'Likely to pass'):(bad?'Very likely to fail':'Very likely to pass');
- $('cf').textContent=pc(Math.min(c,.99))+' sure';
- const q=M.conf.find(r=>c<r[1]);$('cft').textContent=`When it was about this sure in the test group, it was right for ${pc(q[3])} of ${nf(q[2])} students.`+(c<.6?' That’s close to a coin flip, so don’t read much into it.':'');
- $('gauge').style.setProperty('--q',(1-p)*100+'%');$('gauge').setAttribute('aria-label',`Pass ${pc(1-p)}, fail or withdraw ${pc(p)}`);$('g0').textContent='Pass '+pc(1-p);$('g1').textContent='Fail or withdraw '+pc(p);
+ const r=Math.min(99,Math.max(1,Math.round(p*100))),edge=r>=45&&r<=55;
+ $('say').textContent=edge?(bad?'Borderline, just over the line':'Borderline, just under the line'):c<.6?(bad?'Leaning fail':'Leaning pass'):c<.8?(bad?'Likely to fail':'Likely to pass'):(bad?'Very likely to fail':'Very likely to pass');
+ $('cf').textContent=r+'%';$('cft').innerHTML='<b>Estimated probability of failing or withdrawing.</b> The model predicts fail at 50% or above. From 45% to 55% is borderline.';
+ const q=M.cal[Math.min(9,Math.floor(p*10))],hit=edge?M.border[1]:bad?q[3]:1-q[3],lo=Math.round(q[0]*100);
+ $('trust').innerHTML=`<b>Confidence in this prediction: ${hit<.7?'low':hit<.85?'medium':'high'}.</b> `+(edge?`In the test group, borderline predictions were right for ${pc(hit)} of ${nf(M.border[0])} records, close to a coin flip.`:`In the test group, ${nf(q[1])} records got a probability from ${lo}% to ${lo+10}%, and predicting ${bad?'fail':'pass'} was right for ${pc(hit)} of them.`);
+ $('gauge').style.setProperty('--q',(1-p)*100+'%');$('gauge').setAttribute('aria-label',`Pass ${100-r}%, fail or withdraw ${r}%. The mark in the middle is the 50% threshold.`);$('g0').textContent=`Pass ${100-r}%`;$('g1').textContent=`Fail or withdraw ${r}%`;
  const x=vec(S),k=x.map((v,i)=>V.w[i]*(v-V.mean[i]));
- $('why').innerHTML=ORD.map(i=>{const w=Math.min(50,Math.abs(k[i])/3.2*50),r=k[i]>0;return`<div><b>${NAME[i]}</b><span class="t" role="img" aria-label="${Math.abs(k[i])<.08?'almost no effect':r?'pushes toward fail':'pushes toward pass'}"><i style="width:${w}%;${r?'left':'right'}:50%;background:var(--${r?'bad':'desk'})"></i></span></div>`}).join('')+'<div class="sm"><span></span><span class="ends" style="height:auto;font-weight:400;font-size:14px;gap:24px"><em style="font-style:normal">Toward pass</em><em style="font-style:normal">Toward fail</em></span></div>';
+ $('why').innerHTML=ORD.map(i=>{const w=Math.min(50,Math.abs(k[i])/4*50),r=k[i]>0;return`<div><b>${NAME[i]}</b><span class="t" role="img" aria-label="${Math.abs(k[i])<.08?'almost no effect':r?'pushes toward fail':'pushes toward pass'}"><i style="width:${w}%;${r?'left':'right'}:50%;background:var(--${r?'bad':'desk'})"></i></span></div>`}).join('')+'<div class="sm"><span></span><span class="ends" style="height:auto;font-weight:400;font-size:13px;white-space:nowrap;position:relative"><em style="font-style:normal">Toward pass</em><em style="font-style:normal;position:absolute;left:50%;transform:translateX(-50%)">0</em><em style="font-style:normal">Toward fail</em></span></div>';
  const miss=S.due-S.sub,o=miss?[`If you handed in the ${miss>1?miss+' missing assignments':'missing assignment'} with ${S.sub?'the same average':'a typical score'}`,{...S,sub:S.due,avg:S.sub?S.avg:Math.round(V.fill)}]:S.gap>6?['If you studied it again today',{...S,gap:0}]:S.avg<90?['If your average were 10 points higher',{...S,avg:S.avg+10}]:null;
- $('tryit').innerHTML=o?`${o[0]}, the model’s chance of failing would go from <b>${pc(p)}</b> to <b>${pc(p2(o[1]))}</b>.`:'Your assignments, scores and pace are all on the good side. Keep it up.';
+ $('tryit').innerHTML=o?`${o[0]}, the estimated probability of failing would go from <b>${r}%</b> to <b>${pc(p2(o[1]))}</b>.`:'Your assignments, scores and pace are all on the good side. Keep it up.';
  const N=near(S);seats=[...N.l.filter(p=>!p.fail),...N.l.filter(p=>p.fail)];const ok=N.l.filter(p=>!p.fail).length;
- $('hallh').textContent=`Of the 100 real students most like you, ${ok} passed`;
+ $('hallh').textContent=`Of the 100 real course records most like yours, ${ok} passed`;
  $('seats').innerHTML=`<rect x="200" y="2" width="240" height="14" rx="3" fill="var(--desk)"/>`+seats.map(seat).join('');$('seats').setAttribute('aria-label',`Exam hall seating chart: ${ok} passed, ${100-ok} did not`);
- $('hallp').textContent=(N.far>1.6?'Few students were in a situation close to yours, so take this chart lightly. ':'')+'Empty chairs with a crossed paper are students who didn’t pass. Tap a seat to see that student’s situation. None of them were used for training, so treat this as a second opinion.';
- try{localStorage.setItem('fail-forecast-en',JSON.stringify(S))}catch{}};
+ $('hallp').textContent=(N.far>1.6?'Few records are close to your situation, so take this chart lightly. ':'')+'Empty chairs with a crossed paper are students who didn’t pass. Tap a seat to see that student’s situation. None of these records were used for training, so treat this as a second opinion.';
+ try{localStorage.setItem('fail-forecast-en-2',JSON.stringify(S))}catch{}};
 const set=o=>{S={...S,...o};draw()};
 for(const k of['avg','dpw','gap'])$(k).addEventListener('input',e=>set({[k]:+e.target.value}));
 $('form').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.p)set(PRE[d.p][1]);else if(d.n)set({prev:+d.n});else if(d.k=='due'){const n=Math.max(1,Math.min(5,S.due+ +d.d));set({due:n,sub:S.sub==S.due?n:Math.min(S.sub,n)})}else if(d.k)set({sub:Math.max(0,Math.min(S.due,S.sub+ +d.d))})});
 $('load').addEventListener('click',()=>{set(CASE);$('form').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})});
 const tip=$('tip'),show=e=>{const g=e.target.closest('g[data-i]');if(!g){tip.style.display='none';return}const p=seats[g.dataset.i];tip.textContent=`${p.fail?'Did not pass':'Passed'}: handed in ${p.sub} of ${p.due}, ${p.avg==255?'no score yet':'average '+p.avg}, studied ${p.dpw.toFixed(1)} days a week, ${p.gap?'last studied '+p.gap+(p.gap==1?' day':' days')+' ago':'studied that same day'}${p.prev?', '+p.prev+(p.prev==1?' past attempt':' past attempts'):''}`;tip.style.display='block';const r=tip.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(innerWidth-r.width-8,e.clientX+14))+'px';tip.style.top=(e.clientY+r.height+24>innerHeight?e.clientY-r.height-12:e.clientY+16)+'px'};
 $('seats').addEventListener('pointermove',show);$('seats').addEventListener('pointerdown',show);$('seats').addEventListener('pointerleave',e=>{if(e.pointerType=='mouse')tip.style.display='none'});addEventListener('scroll',()=>tip.style.display='none',{passive:true});
-const okS=s=>s&&['due','sub','avg','dpw','gap','prev'].every(k=>Number.isFinite(s[k])),start=d=>{let s=d?.S;if(!okS(s))try{s=JSON.parse(localStorage.getItem('fail-forecast-en'))}catch{}if(okS(s))S=s;draw()};
+const okS=s=>s&&['due','sub','avg','dpw','gap','prev'].every(k=>Number.isFinite(s[k])),start=d=>{let s=d?.S;if(!okS(s))try{s=JSON.parse(localStorage.getItem('fail-forecast-en-2'))}catch{}if(okS(s))S=s;draw()};
 window.claude?.hot?.snapshot?.(()=>({S}));if(window.claude?.hot?.ready)window.claude.hot.ready(start);else start(window.claude?.hot?.data);
 }</script></body></html>

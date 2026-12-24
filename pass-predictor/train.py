@@ -34,4 +34,9 @@ q=te[(te.final_result=='Fail')].sort_values('p2');print(q[k].head(4).to_string()
 a=np.zeros((len(te),5),np.uint8);a[:,0]=te.cdue*8+te.csub;a[:,1]=te.wavg.round().fillna(255);a[:,2]=(te.dpw*36).round();a[:,3]=te.gap;a[:,4]=te.prev*2+te.fail
 a=a[np.random.default_rng(1).permutation(len(a))];R['peers']=base64.b64encode(a.tobytes()).decode()
 R['missed'],R['alarm'],R['nfail']=int(((p2<.5)&(y==1)).sum()),int(((p2>.5)&(y==0)).sum()),int(y.sum());R['missed1'],R['alarm1']=int(((p1<.5)&(y==1)).sum()),int(((p1>.5)&(y==0)).sum())
+# 样本核对：合格 = 训练 + 考试 + 因学生重叠而剔除的旧届记录
+N=json.load(open('counts.json'));old=d[d.code_presentation!='2014J'];ov=old[old.id_student.isin(te.id_student)]
+N.update(earlier=len(old),test=len(te),test_students=int(te.id_student.nunique()),overlap=len(ov),overlap_students=int(ov.id_student.nunique()),train=len(tr));assert N['eligible']==N['train']+N['test']+N['overlap'];R['counts']=N
+# 临界区：四舍五入后 45% 到 55%
+b=np.floor(p2*100+.5);b=(b>=45)&(b<=55);R['border']=[int(b.sum()),float(r2[b].mean())]
 json.dump(R,open('model.json','w'),ensure_ascii=False);R.pop('peers');print(json.dumps(R,ensure_ascii=False,indent=None)[:7000])
